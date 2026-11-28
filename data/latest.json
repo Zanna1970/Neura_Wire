@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-11-28T21:29:26.584180+01:00",
-  "count": 78,
+  "updated_at": "2026-11-29T00:45:12.563391+01:00",
+  "count": 79,
   "articles": [
+    {
+      "id": "61ee60a9181a882f",
+      "title": "Anthropic nega che Claude sia “addestrato a sabotare il lavoro”",
+      "title_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic ha cercato di rispondere alle accuse secondo cui Claude, il chatbot dell’azienda, sta sabotando alcuni tipi di lavoro.",
+      "summary_en": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-11-28T21:45:00+01:00",
+      "date": "2026-11-28",
+      "translated": true
+    },
     {
       "id": "bac1777f48c1ef94",
       "title": "Samsung sta testando una funzionalità che modifica l'angolazione delle foto che hai già scattato",
