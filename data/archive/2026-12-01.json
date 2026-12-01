@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T03:58:46.505913+01:00",
+  "count": 1,
+  "articles": [
+    {
+      "id": "8c0f0380fae13f4b",
+      "title": "Anthropic afferma che la sua intelligenza artificiale non ha infranto gli attuali standard di crittografia",
+      "title_en": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "summary": "Domenica mattina presto (o sabato sera tardi), l'ingegnere informatico di Anthropic Steve Weis ha pubblicato un messaggio criptico su X: \"Cryptography Incident Review Group\", seguito da un collegamento a un sito web scarno. Il sito elencava \"un gruppo di...",
+      "summary_en": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-01T00:06:28+01:00",
+      "date": "2026-12-01",
+      "translated": true
+    }
+  ]
+}
