@@ -419,4 +419,177 @@ async function loadLatest() {
   if (token !== state.loadToken) return;
 
   const arts = data.articles || [];
-  state.sections = [{ date: null,
+  state.sections = [{ date: null, label: null, articles: arts }];
+  state.loadedIds = new Set(arts.map((a) => a.id));
+  state.nextDateIndex = 0;
+
+  els.lastUpdated.textContent = `Aggiornato: ${formatItalianDateTime(data.updated_at)}`;
+  populateSourceFilter();
+  renderArticles();
+}
+
+async function loadArchiveDate(dateStr) {
+  const token = ++state.loadToken;
+  state.isLoadingMore = false;
+  const data = await fetchJson(`data/archive/${dateStr}.json`);
+  if (token !== state.loadToken) return;
+
+  const arts = data.articles || [];
+  state.sections = [{ date: dateStr, label: formatDayLabel(dateStr), articles: arts }];
+  state.loadedIds = new Set(arts.map((a) => a.id));
+
+  const idx = state.dates.findIndex((d) => d.date === dateStr);
+  state.nextDateIndex = idx >= 0 ? idx + 1 : state.dates.length;
+
+  populateSourceFilter();
+  renderArticles();
+}
+
+function updateThemeUI(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+  els.themeToggle.textContent = theme === "dark" ? "Dark" : "Light";
+}
+
+function updateLangUI(lang) {
+  if (els.langToggle) {
+    els.langToggle.textContent = lang === "en" ? "EN" : "IT";
+  }
+}
+
+async function init() {
+  initAmbientParticles();
+
+  // Crea il sensore per lo scorrimento continuo subito dopo la griglia
+  const sentinel = document.createElement("div");
+  sentinel.id = "scroll-sentinel";
+  sentinel.className = "scroll-sentinel";
+  els.grid.insertAdjacentElement("afterend", sentinel);
+  els.sentinel = sentinel;
+
+  const savedTheme = localStorage.getItem("neura-wire-theme") || "dark";
+  updateThemeUI(savedTheme);
+  updateLangUI(state.lang);
+
+  const brandHome = document.getElementById("brand-home");
+  if (brandHome) {
+    brandHome.addEventListener("click", async (e) => {
+      e.preventDefault();
+      state.selectedCategory = "Tutte";
+      state.selectedSource = "Tutte";
+      state.searchQuery = "";
+      els.searchInput.value = "";
+      els.sourceFilter.value = "Tutte";
+      els.archiveSelect.value = "";
+
+      els.dateTabs.querySelectorAll(".tab-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.mode === "latest");
+      });
+      els.categoryPills.querySelectorAll(".pill").forEach((p) => {
+        p.classList.toggle("active", p.dataset.category === "Tutte");
+      });
+
+      await loadLatest();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  els.themeToggle.addEventListener("click", () => {
+    const curr = document.documentElement.getAttribute("data-theme");
+    const next = curr === "dark" ? "light" : "dark";
+    localStorage.setItem("neura-wire-theme", next);
+    updateThemeUI(next);
+  });
+
+  if (els.langToggle) {
+    els.langToggle.addEventListener("click", () => {
+      state.lang = state.lang === "it" ? "en" : "it";
+      localStorage.setItem("neura-wire-lang", state.lang);
+      updateLangUI(state.lang);
+      renderArticles();
+    });
+  }
+
+  try {
+    const datesData = await fetchJson("data/dates.json");
+    state.dates = datesData.dates || [];
+
+    const yesterdayStr = getYesterdayStr();
+    const hasYesterday = state.dates.some((d) => d.date === yesterdayStr);
+    if (hasYesterday) {
+      els.btnYesterday.disabled = false;
+      els.btnYesterday.dataset.date = yesterdayStr;
+    } else if (state.dates.length > 1) {
+      els.btnYesterday.disabled = false;
+      els.btnYesterday.dataset.date = state.dates[1].date;
+    }
+
+    state.dates.forEach((d) => {
+      const opt = document.createElement("option");
+      opt.value = d.date;
+      opt.textContent = `${formatDayLabel(d.date)} (${d.count})`;
+      els.archiveSelect.appendChild(opt);
+    });
+  } catch (e) {
+    console.warn("Archivio date non ancora disponibile:", e);
+  }
+
+  els.dateTabs.querySelectorAll(".tab-btn").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      els.dateTabs.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      els.archiveSelect.value = "";
+      if (btn.dataset.mode === "latest") {
+        await loadLatest();
+      } else if (btn.dataset.date) {
+        await loadArchiveDate(btn.dataset.date);
+      }
+    });
+  });
+
+  els.archiveSelect.addEventListener("change", async (e) => {
+    const dateVal = e.target.value;
+    if (!dateVal) return;
+    els.dateTabs.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+    await loadArchiveDate(dateVal);
+  });
+
+  els.categoryPills.querySelectorAll(".pill").forEach((pill) => {
+    pill.addEventListener("click", () => {
+      els.categoryPills.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
+      pill.classList.add("active");
+      state.selectedCategory = pill.dataset.category;
+      renderArticles();
+    });
+  });
+
+  els.sourceFilter.addEventListener("change", (e) => {
+    state.selectedSource = e.target.value;
+    renderArticles();
+  });
+
+  els.searchInput.addEventListener("input", (e) => {
+    state.searchQuery = e.target.value;
+    renderArticles();
+  });
+
+  try {
+    await loadLatest();
+  } catch (err) {
+    els.grid.innerHTML = `<div class="empty-state">Nessun dato trovato. Avvia prima la GitHub Action o esegui <code>python scripts/fetch_news.py</code>.</div>`;
+  }
+
+  // Caricamento automatico quando si arriva in fondo alla pagina
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0].isIntersecting) {
+          loadNextArchiveDays();
+        }
+      },
+      { rootMargin: "240px" }
+    );
+    observer.observe(sentinel);
+  }
+}
+
+init();
