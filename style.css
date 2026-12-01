@@ -193,7 +193,7 @@ body {
   flex-shrink: 0;
 }
 
-/* Frase personale con stesso carattere, peso e colore di "Aggiornato..." */
+/* Frase personale */
 .header-bio {
   margin-top: 10px;
   padding-top: 10px;
@@ -282,6 +282,28 @@ select:focus, input[type="search"]:focus { border-color: var(--accent); }
 /* Card notizie traslucide */
 .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
 
+/* Separatore data per scorrimento continuo tra giorni */
+.day-divider {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0 4px;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
+}
+
+.day-divider::before,
+.day-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -339,6 +361,37 @@ select:focus, input[type="search"]:focus { border-color: var(--accent); }
   border: 1px dashed var(--border);
   border-radius: 16px;
   color: var(--text-muted);
+}
+
+/* Barra caricamento infinito in fondo */
+.scroll-sentinel {
+  margin-top: 28px;
+  min-height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.load-more-btn {
+  background: var(--control-bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  padding: 9px 18px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.load-more-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 /* Footer */
