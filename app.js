@@ -1,6 +1,10 @@
 const state = {
-  articles: [],
+  sections: [],
+  loadedIds: new Set(),
   dates: [],
+  nextDateIndex: 0,
+  isLoadingMore: false,
+  loadToken: 0,
   selectedCategory: "Tutte",
   selectedSource: "Tutte",
   searchQuery: "",
@@ -19,6 +23,7 @@ const els = {
   categoryPills: document.getElementById("category-pills"),
   themeToggle: document.getElementById("theme-toggle"),
   langToggle: document.getElementById("lang-toggle"),
+  sentinel: null,
 };
 
 function initAmbientParticles() {
@@ -175,7 +180,7 @@ function formatDayLabel(dateStr) {
   const [y, m, d] = dateStr.split("-").map(Number);
   const dt = new Date(y, m - 1, d);
   return new Intl.DateTimeFormat("it-IT", {
-    weekday: "short", day: "2-digit", month: "long", year: "numeric",
+    weekday: "long", day: "2-digit", month: "long", year: "numeric",
   }).format(dt);
 }
 
@@ -191,8 +196,13 @@ async function fetchJson(path) {
   return res.json();
 }
 
-function populateSourceFilter(articles) {
-  const sources = [...new Set(articles.map((a) => a.source))].sort();
+function getAllLoadedArticles() {
+  return state.sections.flatMap((s) => s.articles);
+}
+
+function populateSourceFilter() {
+  const allArticles = getAllLoadedArticles();
+  const sources = [...new Set(allArticles.map((a) => a.source))].sort();
   const prev = state.selectedSource;
   els.sourceFilter.innerHTML = '<option value="Tutte">Tutte le fonti</option>';
   sources.forEach((src) => {
@@ -209,245 +219,204 @@ function getTranslatedUrl(originalUrl) {
   return `https://translate.google.com/translate?sl=auto&tl=it&u=${encodeURIComponent(originalUrl)}`;
 }
 
-function renderArticles() {
+function matchesFilters(art) {
+  if (state.selectedCategory !== "Tutte" && art.category !== state.selectedCategory) return false;
+  if (state.selectedSource !== "Tutte" && art.source !== state.selectedSource) return false;
   const q = state.searchQuery.trim().toLowerCase();
-  const filtered = state.articles.filter((art) => {
-    if (state.selectedCategory !== "Tutte" && art.category !== state.selectedCategory) return false;
-    if (state.selectedSource !== "Tutte" && art.source !== state.selectedSource) return false;
-    if (q) {
-      const hay = `${art.title} ${art.title_en || ""} ${art.summary} ${art.summary_en || ""} ${art.source}`.toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
+  if (q) {
+    const hay = `${art.title} ${art.title_en || ""} ${art.summary} ${art.summary_en || ""} ${art.source}`.toLowerCase();
+    if (!hay.includes(q)) return false;
+  }
+  return true;
+}
 
-  els.statusBar.textContent = `Visualizzate ${filtered.length} notizie su ${state.articles.length} disponibili`;
-  els.grid.innerHTML = "";
+function createCardElement(art) {
+  const card = document.createElement("article");
+  card.className = "card";
 
-  if (filtered.length === 0) {
-    const empty = document.createElement("div");
-    empty.className = "empty-state";
-    empty.textContent = "Nessuna notizia trovata con i filtri selezionati.";
-    els.grid.appendChild(empty);
+  if (art.image) {
+    const img = document.createElement("img");
+    img.className = "card-img";
+    img.src = art.image;
+    img.alt = art.title;
+    img.loading = "lazy";
+    img.onerror = () => img.remove();
+    card.appendChild(img);
+  }
+
+  const body = document.createElement("div");
+  body.className = "card-body";
+
+  const meta = document.createElement("div");
+  meta.className = "card-meta";
+  const badge = document.createElement("span");
+  badge.className = "source-badge";
+  badge.textContent = art.source;
+  const time = document.createElement("time");
+  time.textContent = formatItalianDateTime(art.published_at);
+  meta.append(badge, time);
+
+  const isItalianNative = art.lang === "it" || art.category === "Italia";
+  const displayTitle = !isItalianNative && state.lang === "en" && art.title_en ? art.title_en : art.title;
+  const displaySummary = !isItalianNative && state.lang === "en" && art.summary_en ? art.summary_en : art.summary;
+  const itUrl = isItalianNative ? art.url : getTranslatedUrl(art.url);
+
+  const h2 = document.createElement("h2");
+  h2.className = "card-title";
+  const link = document.createElement("a");
+  link.href = !isItalianNative && state.lang === "en" ? art.url : itUrl;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = displayTitle;
+  h2.appendChild(link);
+
+  const summary = document.createElement("p");
+  summary.className = "card-summary";
+  summary.textContent = displaySummary || "Clicca per leggere l'articolo completo.";
+
+  const actions = document.createElement("div");
+  actions.className = "card-actions";
+
+  if (isItalianNative) {
+    const readLink = document.createElement("a");
+    readLink.href = art.url;
+    readLink.target = "_blank";
+    readLink.rel = "noopener noreferrer";
+    readLink.textContent = "Leggi articolo →";
+    actions.append(readLink);
+  } else {
+    const readItLink = document.createElement("a");
+    readItLink.href = itUrl;
+    readItLink.target = "_blank";
+    readItLink.rel = "noopener noreferrer";
+    readItLink.textContent = "Leggi in Italiano →";
+
+    const readEnLink = document.createElement("a");
+    readEnLink.href = art.url;
+    readEnLink.target = "_blank";
+    readEnLink.rel = "noopener noreferrer";
+    readEnLink.textContent = "Originale (EN) ↗";
+
+    actions.append(readItLink, readEnLink);
+  }
+
+  body.append(meta, h2, summary, actions);
+  card.appendChild(body);
+  return card;
+}
+
+function updateSentinel() {
+  if (!els.sentinel) return;
+  els.sentinel.innerHTML = "";
+
+  if (state.dates.length === 0) return;
+
+  if (state.isLoadingMore) {
+    els.sentinel.textContent = "Caricamento notizie del giorno precedente...";
     return;
   }
 
-  filtered.forEach((art) => {
-    const card = document.createElement("article");
-    card.className = "card";
+  if (state.nextDateIndex >= state.dates.length) {
+    els.sentinel.textContent = "Hai raggiunto l'inizio dell'archivio.";
+    return;
+  }
 
-    if (art.image) {
-      const img = document.createElement("img");
-      img.className = "card-img";
-      img.src = art.image;
-      img.alt = art.title;
-      img.loading = "lazy";
-      img.onerror = () => img.remove();
-      card.appendChild(img);
+  const nextDate = state.dates[state.nextDateIndex];
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "load-more-btn";
+  btn.textContent = `Carica ${formatDayLabel(nextDate.date)} (${nextDate.count})`;
+  btn.addEventListener("click", () => loadNextArchiveDays());
+  els.sentinel.appendChild(btn);
+}
+
+function renderArticles() {
+  const totalAvailable = getAllLoadedArticles().length;
+  let totalVisible = 0;
+  els.grid.innerHTML = "";
+
+  state.sections.forEach((sec) => {
+    const filtered = sec.articles.filter(matchesFilters);
+    if (filtered.length === 0) return;
+
+    if (sec.label) {
+      const divider = document.createElement("div");
+      divider.className = "day-divider";
+      divider.textContent = sec.label;
+      els.grid.appendChild(divider);
     }
 
-    const body = document.createElement("div");
-    body.className = "card-body";
-
-    const meta = document.createElement("div");
-    meta.className = "card-meta";
-    const badge = document.createElement("span");
-    badge.className = "source-badge";
-    badge.textContent = art.source;
-    const time = document.createElement("time");
-    time.textContent = formatItalianDateTime(art.published_at);
-    meta.append(badge, time);
-
-    const isItalianNative = art.lang === "it" || art.category === "Italia";
-    const displayTitle = !isItalianNative && state.lang === "en" && art.title_en ? art.title_en : art.title;
-    const displaySummary = !isItalianNative && state.lang === "en" && art.summary_en ? art.summary_en : art.summary;
-    const itUrl = isItalianNative ? art.url : getTranslatedUrl(art.url);
-
-    const h2 = document.createElement("h2");
-    h2.className = "card-title";
-    const link = document.createElement("a");
-    link.href = !isItalianNative && state.lang === "en" ? art.url : itUrl;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    link.textContent = displayTitle;
-    h2.appendChild(link);
-
-    const summary = document.createElement("p");
-    summary.className = "card-summary";
-    summary.textContent = displaySummary || "Clicca per leggere l'articolo completo.";
-
-    const actions = document.createElement("div");
-    actions.className = "card-actions";
-
-    if (isItalianNative) {
-      const readLink = document.createElement("a");
-      readLink.href = art.url;
-      readLink.target = "_blank";
-      readLink.rel = "noopener noreferrer";
-      readLink.textContent = "Leggi articolo →";
-      actions.append(readLink);
-    } else {
-      const readItLink = document.createElement("a");
-      readItLink.href = itUrl;
-      readItLink.target = "_blank";
-      readItLink.rel = "noopener noreferrer";
-      readItLink.textContent = "Leggi in Italiano →";
-
-      const readEnLink = document.createElement("a");
-      readEnLink.href = art.url;
-      readEnLink.target = "_blank";
-      readEnLink.rel = "noopener noreferrer";
-      readEnLink.textContent = "Originale (EN) ↗";
-
-      actions.append(readItLink, readEnLink);
-    }
-
-    body.append(meta, h2, summary, actions);
-    card.appendChild(body);
-    els.grid.appendChild(card);
+    filtered.forEach((art) => {
+      els.grid.appendChild(createCardElement(art));
+      totalVisible++;
+    });
   });
+
+  els.statusBar.textContent = `Visualizzate ${totalVisible} notizie su ${totalAvailable} caricate`;
+
+  if (totalVisible === 0) {
+    const empty = document.createElement("div");
+    empty.className = "empty-state";
+    empty.textContent = "Nessuna notizia trovata con i filtri selezionati nei giorni caricati.";
+    els.grid.appendChild(empty);
+  }
+
+  updateSentinel();
+}
+
+async function loadNextArchiveDays() {
+  if (state.isLoadingMore || state.nextDateIndex >= state.dates.length) return;
+
+  const token = state.loadToken;
+  state.isLoadingMore = true;
+  updateSentinel();
+
+  let addedVisible = 0;
+  let checkedDays = 0;
+
+  try {
+    // Carica finche trova almeno un giorno con notizie visibili (max 3 giorni per colpo)
+    while (state.nextDateIndex < state.dates.length && checkedDays < 3 && addedVisible === 0) {
+      const dateEntry = state.dates[state.nextDateIndex];
+      state.nextDateIndex++;
+
+      const data = await fetchJson(`data/archive/${dateEntry.date}.json`);
+      if (token !== state.loadToken) return;
+
+      const fresh = (data.articles || []).filter((art) => !state.loadedIds.has(art.id));
+      if (fresh.length === 0) {
+        continue;
+      }
+
+      checkedDays++;
+      fresh.forEach((art) => state.loadedIds.add(art.id));
+      state.sections.push({
+        date: dateEntry.date,
+        label: formatDayLabel(dateEntry.date),
+        articles: fresh,
+      });
+
+      addedVisible += fresh.filter(matchesFilters).length;
+    }
+
+    if (token !== state.loadToken) return;
+    populateSourceFilter();
+    renderArticles();
+  } catch (err) {
+    console.warn("Errore caricamento giorno precedente:", err);
+  } finally {
+    if (token === state.loadToken) {
+      state.isLoadingMore = false;
+      updateSentinel();
+    }
+  }
 }
 
 async function loadLatest() {
+  const token = ++state.loadToken;
+  state.isLoadingMore = false;
   const data = await fetchJson("data/latest.json");
-  state.articles = data.articles || [];
-  els.lastUpdated.textContent = `Aggiornato: ${formatItalianDateTime(data.updated_at)}`;
-  populateSourceFilter(state.articles);
-  renderArticles();
-}
+  if (token !== state.loadToken) return;
 
-async function loadArchiveDate(dateStr) {
-  const data = await fetchJson(`data/archive/${dateStr}.json`);
-  state.articles = data.articles || [];
-  populateSourceFilter(state.articles);
-  renderArticles();
-}
-
-function updateThemeUI(theme) {
-  document.documentElement.setAttribute("data-theme", theme);
-  els.themeToggle.textContent = theme === "dark" ? "Dark" : "Light";
-}
-
-function updateLangUI(lang) {
-  if (els.langToggle) {
-    els.langToggle.textContent = lang === "en" ? "EN" : "IT";
-  }
-}
-
-async function init() {
-  initAmbientParticles();
-
-  const savedTheme = localStorage.getItem("neura-wire-theme") || "dark";
-  updateThemeUI(savedTheme);
-  updateLangUI(state.lang);
-
-  const brandHome = document.getElementById("brand-home");
-  if (brandHome) {
-    brandHome.addEventListener("click", async (e) => {
-      e.preventDefault();
-      state.selectedCategory = "Tutte";
-      state.selectedSource = "Tutte";
-      state.searchQuery = "";
-      els.searchInput.value = "";
-      els.sourceFilter.value = "Tutte";
-      els.archiveSelect.value = "";
-
-      els.dateTabs.querySelectorAll(".tab-btn").forEach((b) => {
-        b.classList.toggle("active", b.dataset.mode === "latest");
-      });
-      els.categoryPills.querySelectorAll(".pill").forEach((p) => {
-        p.classList.toggle("active", p.dataset.category === "Tutte");
-      });
-
-      await loadLatest();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-  }
-
-  els.themeToggle.addEventListener("click", () => {
-    const curr = document.documentElement.getAttribute("data-theme");
-    const next = curr === "dark" ? "light" : "dark";
-    localStorage.setItem("neura-wire-theme", next);
-    updateThemeUI(next);
-  });
-
-  if (els.langToggle) {
-    els.langToggle.addEventListener("click", () => {
-      state.lang = state.lang === "it" ? "en" : "it";
-      localStorage.setItem("neura-wire-lang", state.lang);
-      updateLangUI(state.lang);
-      renderArticles();
-    });
-  }
-
-  try {
-    const datesData = await fetchJson("data/dates.json");
-    state.dates = datesData.dates || [];
-
-    const yesterdayStr = getYesterdayStr();
-    const hasYesterday = state.dates.some((d) => d.date === yesterdayStr);
-    if (hasYesterday) {
-      els.btnYesterday.disabled = false;
-      els.btnYesterday.dataset.date = yesterdayStr;
-    } else if (state.dates.length > 1) {
-      els.btnYesterday.disabled = false;
-      els.btnYesterday.dataset.date = state.dates[1].date;
-    }
-
-    state.dates.forEach((d) => {
-      const opt = document.createElement("option");
-      opt.value = d.date;
-      opt.textContent = `${formatDayLabel(d.date)} (${d.count})`;
-      els.archiveSelect.appendChild(opt);
-    });
-  } catch (e) {
-    console.warn("Archivio date non ancora disponibile:", e);
-  }
-
-  els.dateTabs.querySelectorAll(".tab-btn").forEach((btn) => {
-    btn.addEventListener("click", async () => {
-      els.dateTabs.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      els.archiveSelect.value = "";
-      if (btn.dataset.mode === "latest") {
-        await loadLatest();
-      } else if (btn.dataset.date) {
-        await loadArchiveDate(btn.dataset.date);
-      }
-    });
-  });
-
-  els.archiveSelect.addEventListener("change", async (e) => {
-    const dateVal = e.target.value;
-    if (!dateVal) return;
-    els.dateTabs.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
-    await loadArchiveDate(dateVal);
-  });
-
-  els.categoryPills.querySelectorAll(".pill").forEach((pill) => {
-    pill.addEventListener("click", () => {
-      els.categoryPills.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
-      pill.classList.add("active");
-      state.selectedCategory = pill.dataset.category;
-      renderArticles();
-    });
-  });
-
-  els.sourceFilter.addEventListener("change", (e) => {
-    state.selectedSource = e.target.value;
-    renderArticles();
-  });
-
-  els.searchInput.addEventListener("input", (e) => {
-    state.searchQuery = e.target.value;
-    renderArticles();
-  });
-
-  try {
-    await loadLatest();
-  } catch (err) {
-    els.grid.innerHTML = `<div class="empty-state">Nessun dato trovato. Avvia prima la GitHub Action o esegui <code>python scripts/fetch_news.py</code>.</div>`;
-  }
-}
-
-init();
+  const arts = data.articles || [];
+  state.sections = [{ date: null,
