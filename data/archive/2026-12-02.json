@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T04:02:23.597030+01:00",
+  "count": 2,
+  "articles": [
+    {
+      "id": "019b4423fc9b0bdf",
+      "title": "Lo scandalo Jensen Huang in corso: una cronologia",
+      "title_en": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "La nostra cronologia aggiornata di ciò che è accaduto dopo le dimissioni e il reinserimento del co-fondatore e CEO di Nvidia Jensen Huang.",
+      "summary_en": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-02T00:45:58+01:00",
+      "date": "2026-12-02",
+      "translated": true
+    },
+    {
+      "id": "0f0a03a9cc046df3",
+      "title": "Ora puoi utilizzare Claude parlando con il tuo Apple Watch",
+      "title_en": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "summary": "Una nuova app Claude dedicata per Apple Watch consente agli utenti di connettersi con il proprio chatbot tramite semplici comandi verbali.",
+      "summary_en": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-02T00:25:16+01:00",
+      "date": "2026-12-02",
+      "translated": true
+    }
+  ]
+}
