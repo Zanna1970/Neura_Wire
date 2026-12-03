@@ -1,7 +1,7 @@
 {
   "date": "2026-11-18",
-  "updated_at": "2026-12-02T16:10:55.297598+01:00",
-  "count": 87,
+  "updated_at": "2026-12-03T08:48:43.410341+01:00",
+  "count": 88,
   "articles": [
     {
       "id": "49ff21afd78ef9de",
@@ -53,6 +53,21 @@
       "title": "Presentazione di Gemini 4 Neon",
       "title_en": "Introducing Gemini 4 Neon",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "summary": "",
+      "summary_en": "",
+      "image": "",
+      "source": "Google DeepMind",
+      "category": "Laboratori",
+      "lang": "en",
+      "published_at": "2026-11-18T22:35:43+01:00",
+      "date": "2026-11-18",
+      "translated": true
+    },
+    {
+      "id": "038b605491b0a4a8",
+      "title": "Presentazione di Gemini 4 Live e Gemini 4 Live Translate",
+      "title_en": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
       "summary": "",
       "summary_en": "",
       "image": "",
