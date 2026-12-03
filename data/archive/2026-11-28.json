@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
-  "updated_at": "2026-12-02T12:10:11.010572+01:00",
-  "count": 9,
+  "updated_at": "2026-12-03T16:16:07.041573+01:00",
+  "count": 10,
   "articles": [
     {
       "id": "61ee60a9181a882f",
@@ -135,6 +135,21 @@
       "category": "Italia",
       "lang": "it",
       "published_at": "2026-11-28T08:00:51+01:00",
+      "date": "2026-11-28",
+      "translated": true
+    },
+    {
+      "id": "edaed740a3692733",
+      "title": "Valutazione degli agenti interamente sull'Hub",
+      "title_en": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "summary": "",
+      "summary_en": "",
+      "image": "",
+      "source": "Hugging Face",
+      "category": "Laboratori",
+      "lang": "en",
+      "published_at": "2026-11-28T01:00:00+01:00",
       "date": "2026-11-28",
       "translated": true
     }
