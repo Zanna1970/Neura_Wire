@@ -1,7 +1,7 @@
 {
   "date": "2026-11-15",
-  "updated_at": "2026-11-18T02:01:37.039344+01:00",
-  "count": 14,
+  "updated_at": "2026-12-04T16:40:11.860188+01:00",
+  "count": 11,
   "articles": [
     {
       "id": "2e8f421d2ee2a3df",
@@ -124,21 +124,6 @@
       "translated": true
     },
     {
-      "id": "1e07150b16e95ceb",
-      "title": "Musk vuole il ritorno di Jensen Huang alla guida di NVIDIA",
-      "title_en": "Musk vuole il ritorno di Jensen Huang alla guida di NVIDIA",
-      "url": "https://www.punto-informatico.it/musk-vuole-ritorno-jensen-huang-guida-nvidia/",
-      "summary": "Elon Musk è uno dei firmatari della petizione con la quale viene chiesto al consiglio di amministrazione di reintegrare Jensen Huang come CEO. The post Musk vuole il ritorno di Jensen Huang alla guida di NVIDIA appeared first on Punto...",
-      "summary_en": "Elon Musk è uno dei firmatari della petizione con la quale viene chiesto al consiglio di amministrazione di reintegrare Jensen Huang come CEO. The post Musk vuole il ritorno di Jensen Huang alla guida di NVIDIA appeared first on Punto...",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/11/NVIDIA-3.jpg",
-      "source": "Punto Informatico",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-11-15T15:59:48+01:00",
-      "date": "2026-11-15",
-      "translated": true
-    },
-    {
       "id": "13482003797f2776",
       "title": "Una panoramica dei giorni disordinati di Jensen Huang",
       "title_en": "An overview of Jensen Huang’s messy days",
@@ -165,36 +150,6 @@
       "category": "Italia",
       "lang": "it",
       "published_at": "2026-11-15T10:44:21+01:00",
-      "date": "2026-11-15",
-      "translated": true
-    },
-    {
-      "id": "5336ac3697a23886",
-      "title": "Tesla apre gli ordini del Cybercab ai privati: costa 29.990 dollari più abbonamento mensile",
-      "title_en": "Tesla apre gli ordini del Cybercab ai privati: costa 29.990 dollari più abbonamento mensile",
-      "url": "https://www.hdmotori.it/tesla-ordini-cybercab-privati/",
-      "summary": "Il robotaxi a due posti di Tesla debutta per l'uso personale ad Austin: consegne da dicembre 2026 e canone di 299 dollari per la guida autonoma.",
-      "summary_en": "Il robotaxi a due posti di Tesla debutta per l'uso personale ad Austin: consegne da dicembre 2026 e canone di 299 dollari per la guida autonoma.",
-      "image": "https://hd2.tudocdn.net/1385330?w=660",
-      "source": "HDblog",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-11-15T09:00:28+01:00",
-      "date": "2026-11-15",
-      "translated": true
-    },
-    {
-      "id": "11670549a20cabbd",
-      "title": "SSD, attenzione ai software che possono usurare l’unità più velocemente",
-      "title_en": "SSD, attenzione ai software che possono usurare l’unità più velocemente",
-      "url": "https://www.hdblog.it/portatili/articoli/n676835/ssd-software-possono-usurarlo-velocemente/",
-      "summary": "L’utilizzo di alcuni programmi incide sulla longevità di un SSD.",
-      "summary_en": "L’utilizzo di alcuni programmi incide sulla longevità di un SSD.",
-      "image": "https://hd2.tudocdn.net/1384792?w=660",
-      "source": "HDblog",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-11-15T08:55:00+01:00",
       "date": "2026-11-15",
       "translated": true
     },

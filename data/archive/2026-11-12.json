@@ -1,7 +1,7 @@
 {
   "date": "2026-11-12",
-  "updated_at": "2026-12-04T16:03:19.473967+01:00",
-  "count": 27,
+  "updated_at": "2026-12-04T16:40:11.860188+01:00",
+  "count": 26,
   "articles": [
     {
       "id": "32df4f7d6cd40e27",
@@ -84,20 +84,6 @@
       "source": "TechCrunch AI",
       "category": "Media & Tech",
       "published_at": "2026-11-12T21:26:47+01:00",
-      "date": "2026-11-12",
-      "translated": true
-    },
-    {
-      "id": "eeb3027690b25fcf",
-      "title": "Nvidia ha confermato in privato di poter tracciare i chip per combattere il contrabbando, anche se l’industria ne metteva pubblicamente in dubbio la fattibilità",
-      "title_en": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-      "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-      "summary": "I rappresentanti di Nvidia hanno detto al rappresentante dell'Illinois Bill Foster che sarebbe tecnicamente possibile implementare le misure anti-contrabbando richieste nel Chip Security Act, Foster ha detto al MIT Technology Review in un'intervista...",
-      "summary_en": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview...",
-      "image": "",
-      "source": "MIT Tech Review",
-      "category": "Media & Tech",
-      "published_at": "2026-11-12T21:16:24+01:00",
       "date": "2026-11-12",
       "translated": true
     },

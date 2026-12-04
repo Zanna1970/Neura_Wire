@@ -1,7 +1,7 @@
 {
   "date": "2026-11-13",
-  "updated_at": "2026-11-23T00:39:27.824747+01:00",
-  "count": 41,
+  "updated_at": "2026-12-04T16:40:11.860188+01:00",
+  "count": 39,
   "articles": [
     {
       "id": "a53b6d6797d1d8ce",
@@ -336,20 +336,6 @@
       "translated": true
     },
     {
-      "id": "136644a5b7dab6b2",
-      "title": "Il download: il punto cieco della Silicon Valley e il piano di tracciamento dei chip di Nvidia",
-      "title_en": "The Download: Silicon Valley’s blind spot and Nvidia’s chip-tracking plan",
-      "url": "https://www.technologyreview.com/2026/11/13/1148551/the-download-silicon-valley-midterms-nvidia-chip-tracking/",
-      "summary": "Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. La Silicon Valley afferma di conoscere il futuro. Allora perché le elezioni intermedie sono state così sbagliate? —Aaron Zamost,...",
-      "summary_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Silicon Valley claims to know the future. So why did it get the midterms so wrong? —Aaron Zamost,...",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/06/mars2026-kvitsoy4.jpg?w=840",
-      "source": "MIT Tech Review",
-      "category": "Media & Tech",
-      "published_at": "2026-11-13T14:10:00+01:00",
-      "date": "2026-11-13",
-      "translated": true
-    },
-    {
       "id": "cea0e000c38dfa2e",
       "title": "I VC israeliani vedono opportunità per gli sfidanti nel tumulto di Nvidia",
       "title_en": "Israel’s VCs see opportunity for challengers in Nvidia’s turmoil",
@@ -360,21 +346,6 @@
       "source": "TechCrunch AI",
       "category": "Media & Tech",
       "published_at": "2026-11-13T13:52:19+01:00",
-      "date": "2026-11-13",
-      "translated": true
-    },
-    {
-      "id": "8b71c4fcca57dfa0",
-      "title": "Danni ai cavi sottomarini, il precedente che cambia le regole",
-      "title_en": "Danni ai cavi sottomarini, il precedente che cambia le regole",
-      "url": "https://www.agendadigitale.eu/infrastrutture/danni-ai-cavi-sottomarini-il-precedente-che-cambia-le-regole/",
-      "summary": "Dopo una serie di incidenti nel Baltico, la giustizia finlandese afferma il diritto di processare l’equipaggio di una nave straniera per danni prodotti fuori dalle proprie acque. La sentenza Fitburg rafforza gli strumenti degli Stati...",
-      "summary_en": "Dopo una serie di incidenti nel Baltico, la giustizia finlandese afferma il diritto di processare l’equipaggio di una nave straniera per danni prodotti fuori dalle proprie acque. La sentenza Fitburg rafforza gli strumenti degli Stati...",
-      "image": "",
-      "source": "Agenda Digitale",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-11-13T13:41:00+01:00",
       "date": "2026-11-13",
       "translated": true
     },

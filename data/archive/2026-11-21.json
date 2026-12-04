@@ -1,7 +1,7 @@
 {
   "date": "2026-11-21",
-  "updated_at": "2026-11-26T02:50:22.263484+01:00",
-  "count": 15,
+  "updated_at": "2026-12-04T16:40:11.860188+01:00",
+  "count": 12,
   "articles": [
     {
       "id": "7289e21f33e265e9",
@@ -45,21 +45,6 @@
       "category": "Media & Tech",
       "lang": "en",
       "published_at": "2026-11-21T21:03:37+01:00",
-      "date": "2026-11-21",
-      "translated": true
-    },
-    {
-      "id": "baac92c85945c29d",
-      "title": "Fino a 800€ in Buoni Regalo Amazon con Crédit Agricole: ecco come",
-      "title_en": "Fino a 800€ in Buoni Regalo Amazon con Crédit Agricole: ecco come",
-      "url": "https://www.punto-informatico.it/fintech/conti/800-euro-buoni-regalo-amazon-credit-agricole-promozione/",
-      "summary": "La nuova promozione di Crédit Agricole consente ai nuovi clienti di ottenere [affiliate_link link_id=”559″]fino a 800 euro in Buoni Regalo Amazon[/affiliate_link]. Al centro dell’iniziativa vi è il conto corrente online della banca...",
-      "summary_en": "La nuova promozione di Crédit Agricole consente ai nuovi clienti di ottenere [affiliate_link link_id=”559″]fino a 800 euro in Buoni Regalo Amazon[/affiliate_link]. Al centro dell’iniziativa vi è il conto corrente online della banca...",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/11/cofanetto-regalo-credit-agricole-amazon.jpg",
-      "source": "Punto Informatico",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-11-21T19:32:36+01:00",
       "date": "2026-11-21",
       "translated": true
     },
@@ -124,21 +109,6 @@
       "translated": true
     },
     {
-      "id": "91cb327e32649b85",
-      "title": "NVIDIA: nuove indagini della California e della SEC",
-      "title_en": "NVIDIA: nuove indagini della California e della SEC",
-      "url": "https://www.punto-informatico.it/nvidia-nuove-indagini-california-sec/",
-      "summary": "Il Procuratore Generale della California e la SEC hanno avviato indagini per valutare se NVIDIA abbia ingannato gli investitori con pratiche illegali. The post NVIDIA: nuove indagini della California e della SEC appeared first on Punto...",
-      "summary_en": "Il Procuratore Generale della California e la SEC hanno avviato indagini per valutare se NVIDIA abbia ingannato gli investitori con pratiche illegali. The post NVIDIA: nuove indagini della California e della SEC appeared first on Punto...",
-      "image": "https://www.punto-informatico.it/app/uploads/2026/11/NVIDIA-8.jpg",
-      "source": "Punto Informatico",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-11-21T13:20:44+01:00",
-      "date": "2026-11-21",
-      "translated": true
-    },
-    {
       "id": "1affe04b632f2299",
       "title": "Claude e l’ipotesi di Riemann, un matematico annuncia una prova da verificare",
       "title_en": "Claude e l’ipotesi di Riemann, un matematico annuncia una prova da verificare",
@@ -195,21 +165,6 @@
       "category": "Italia",
       "lang": "it",
       "published_at": "2026-11-21T09:15:00+01:00",
-      "date": "2026-11-21",
-      "translated": true
-    },
-    {
-      "id": "c7f329e50c24d93e",
-      "title": "Milano AutoClassica 2026, un viaggio tra le leggende: le meraviglie da non perdere",
-      "title_en": "Milano AutoClassica 2026, un viaggio tra le leggende: le meraviglie da non perdere",
-      "url": "https://www.hdmotori.it/milano-autoclassica-2026-modelli-protagonisti/",
-      "summary": "Il passato dell'automobile non appartiene soltanto ai musei. Continua a vivere nelle carrozzerie disegnate a mano, nei motori che hanno segnato intere generazioni e nelle sportive contemporanee che cercano di raccoglierne l'eredità. È...",
-      "summary_en": "Il passato dell'automobile non appartiene soltanto ai musei. Continua a vivere nelle carrozzerie disegnate a mano, nei motori che hanno segnato intere generazioni e nelle sportive contemporanee che cercano di raccoglierne l'eredità. È...",
-      "image": "https://hd2.tudocdn.net/1387195?w=660",
-      "source": "HDblog",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-11-21T09:00:58+01:00",
       "date": "2026-11-21",
       "translated": true
     },

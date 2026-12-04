@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
-  "updated_at": "2026-12-03T20:39:06.054285+01:00",
-  "count": 10,
+  "updated_at": "2026-12-04T16:40:11.860188+01:00",
+  "count": 8,
   "articles": [
     {
       "id": "61ee60a9181a882f",
@@ -90,36 +90,6 @@
       "category": "Media & Tech",
       "lang": "en",
       "published_at": "2026-11-28T15:00:00+01:00",
-      "date": "2026-11-28",
-      "translated": true
-    },
-    {
-      "id": "0c3bd33803f6a415",
-      "title": "Galaxy A38, batteria più duratura grazie al moderno chip MediaTek",
-      "title_en": "Galaxy A38, batteria più duratura grazie al moderno chip MediaTek",
-      "url": "https://www.hdblog.it/smartphone/articoli/n678573/galaxy-a38-batteria-piu-duratura-grazie-al-moderno-chip-mediatek/",
-      "summary": "e ai 6.000 mAh",
-      "summary_en": "e ai 6.000 mAh",
-      "image": "https://hd2.tudocdn.net/1387475?w=660",
-      "source": "HDblog",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-11-28T10:35:00+01:00",
-      "date": "2026-11-28",
-      "translated": true
-    },
-    {
-      "id": "4c85a0fbd2aa413c",
-      "title": "F1 2030, la rivoluzione dei V8 2.1 Turbo: analisi tecnica, possibile addio all’aerodinamica attiva e retroscena politici",
-      "title_en": "F1 2030, la rivoluzione dei V8 2.1 Turbo: analisi tecnica, possibile addio all’aerodinamica attiva e retroscena politici",
-      "url": "https://www.hdmotori.it/f1-2030-la-rivoluzione-dei-v8-2-1-turbo-analisi-tecnica-possibile-addio-allaerodinamica-attiva/",
-      "summary": "La Formula 1 prepara il ritorno ai V8 turbo nel 2030: meno potenza elettrica, monoposto più leggere e nuovi equilibri industriali tra i motoristi",
-      "summary_en": "La Formula 1 prepara il ritorno ai V8 turbo nel 2030: meno potenza elettrica, monoposto più leggere e nuovi equilibri industriali tra i motoristi",
-      "image": "https://hd2.tudocdn.net/1388871?w=660",
-      "source": "HDblog",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-11-28T10:00:38+01:00",
       "date": "2026-11-28",
       "translated": true
     },
