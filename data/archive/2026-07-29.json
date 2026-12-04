@@ -1,14 +1,14 @@
 {
   "date": "2026-07-29",
-  "updated_at": "2026-12-04T16:40:11.860188+01:00",
+  "updated_at": "2026-12-04T22:07:21.809439+01:00",
   "count": 1,
   "articles": [
     {
       "id": "dcb164d12c394efa",
-      "title": "Da CUDA a MLX: come K-Search porta decenni di esperienza nel kernel in Apple Silicon",
+      "title": "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon",
       "title_en": "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon",
       "url": "http://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
-      "summary": "Figura 1: mappa di traduzione dell'ottimizzazione da CUDA a MLX. La conoscenza dell'ottimizzazione CUDA può essere tradotta in strategie MLX native dell'architettura anziché copiare istruzioni per istruzioni. Siamo di fronte a una nuova epoca nell'informatica. L'hardware è...",
+      "summary": "Figure 1: CUDA-to-MLX optimization translation map. CUDA optimization knowledge can be translated into architecture-native MLX strategies rather than copied instruction-for-instruction. We face a new epoch in computing. Hardware is...",
       "summary_en": "Figure 1: CUDA-to-MLX optimization translation map. CUDA optimization knowledge can be translated into architecture-native MLX strategies rather than copied instruction-for-instruction. We face a new epoch in computing. Hardware is...",
       "image": "https://bair.berkeley.edu/static/blog/cuda-to-mlx-k-search/cover.svg",
       "source": "BAIR Berkeley",
@@ -16,7 +16,7 @@
       "lang": "en",
       "published_at": "2026-07-29T11:00:00+02:00",
       "date": "2026-07-29",
-      "translated": true
+      "translated": false
     }
   ]
 }

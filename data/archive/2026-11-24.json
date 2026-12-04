@@ -1,6 +1,6 @@
 {
   "date": "2026-11-24",
-  "updated_at": "2026-12-04T16:40:11.860188+01:00",
+  "updated_at": "2026-12-04T22:07:21.809439+01:00",
   "count": 56,
   "articles": [
     {
@@ -110,10 +110,10 @@
     },
     {
       "id": "15de07f0ce6e6083",
-      "title": "Il sistema Agentic personalizza i controlli fisici per aiutare gli utenti a \"DJ la loro arte\"",
+      "title": "Agentic system personalizes physical controls to help users “DJ their art”",
       "title_en": "Agentic system personalizes physical controls to help users “DJ their art”",
       "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-      "summary": "\"TangiMap\" utilizza un agente AI per riprogrammare il modo in cui vengono utilizzati pulsanti, manopole e cursori, aiutando gli utenti a fare cose come modificare foto ed eseguire musica in modo più dinamico e tattile.",
+      "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
       "summary_en": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-csail-TangiMap.jpg?itok=eoPhYjUD",
       "source": "MIT News AI",
@@ -121,7 +121,7 @@
       "lang": "en",
       "published_at": "2026-11-24T20:30:00+01:00",
       "date": "2026-11-24",
-      "translated": true
+      "translated": false
     },
     {
       "id": "949a815f425dc11c",
@@ -410,10 +410,10 @@
     },
     {
       "id": "0d108e7b71c40649",
-      "title": "Come Gemini sta cambiando le regole del gioco per l'organizzazione e i fan di Golden State.",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
       "title_en": "How Gemini is changing the game for Golden State's organization and fans.",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "summary": "Google Gemini collabora con Golden State per potenziare le esperienze dei fan e le operazioni aziendali per Warriors, Valkyries e Chase Center. Vedi le notizie.",
+      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "summary_en": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -421,7 +421,7 @@
       "lang": "en",
       "published_at": "2026-11-24T17:00:00+01:00",
       "date": "2026-11-24",
-      "translated": true
+      "translated": false
     },
     {
       "id": "352ca41f41cfcf5a",
@@ -560,10 +560,10 @@
     },
     {
       "id": "10ef75306f1db512",
-      "title": "Dallo spettro alla struttura: identificazione di molecole con competenze di spettrometria di massa per Google Antigravity",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "title_en": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "summary": "Mass Spec Skills consente agli scienziati che utilizzano Google Antigravity di interpretare gli spettri di massa tandem.",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "summary_en": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind",
@@ -571,7 +571,7 @@
       "lang": "en",
       "published_at": "2026-11-24T14:07:53+01:00",
       "date": "2026-11-24",
-      "translated": true
+      "translated": false
     },
     {
       "id": "ac2f786b30f6d457",

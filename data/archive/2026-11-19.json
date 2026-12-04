@@ -1,6 +1,6 @@
 {
   "date": "2026-11-19",
-  "updated_at": "2026-12-04T16:40:11.860188+01:00",
+  "updated_at": "2026-12-04T22:07:21.809439+01:00",
   "count": 62,
   "articles": [
     {
@@ -185,10 +185,10 @@
     },
     {
       "id": "1b3aafed7dd5d45c",
-      "title": "Presentazione del recupero degli strumenti nell'API Gemini",
+      "title": "Introducing Tool Retrieval in the Gemini API",
       "title_en": "Introducing Tool Retrieval in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "summary": "Scintilla dei Gemelli su uno sfondo spaziale",
+      "summary": "Gemini spark on a space background",
       "summary_en": "Gemini spark on a space background",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -196,7 +196,7 @@
       "lang": "en",
       "published_at": "2026-11-19T19:00:00+01:00",
       "date": "2026-11-19",
-      "translated": true
+      "translated": false
     },
     {
       "id": "ee20d352f0da08b7",
@@ -260,10 +260,10 @@
     },
     {
       "id": "d47c74f9a7ce43a8",
-      "title": "Walter Isaacson sulla curiosità e la creatività nell'era dell'intelligenza artificiale.",
+      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
       "title_en": "Walter Isaacson on curiosity and creativity in the AI age.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "summary": "Walter Isaacson si unisce a Google per discutere di come i più grandi innovatori della storia ispirano la creatività e il giudizio umano nell'era dell'intelligenza artificiale. Guarda l'episodio.",
+      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
       "summary_en": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -271,7 +271,7 @@
       "lang": "en",
       "published_at": "2026-11-19T18:00:00+01:00",
       "date": "2026-11-19",
-      "translated": true
+      "translated": false
     },
     {
       "id": "8bc2fdc1aef603b8",

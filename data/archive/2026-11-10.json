@@ -1,6 +1,6 @@
 {
   "date": "2026-11-10",
-  "updated_at": "2026-12-04T16:40:11.860188+01:00",
+  "updated_at": "2026-12-04T22:07:21.809439+01:00",
   "count": 12,
   "articles": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "id": "6d8eb3bcd497222d",
-      "title": "Gemini 4 Carbon è ora disponibile",
+      "title": "Gemini 4 Carbon is now available",
       "title_en": "Gemini 4 Carbon is now available",
       "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
       "summary": "",
@@ -45,7 +45,7 @@
       "lang": "en",
       "published_at": "2026-11-10T17:03:47+01:00",
       "date": "2026-11-10",
-      "translated": true
+      "translated": false
     },
     {
       "id": "59a8a5dd3afc5312",
