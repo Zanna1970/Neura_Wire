@@ -36,22 +36,40 @@ FEEDS = [
     {"name": "Ars Technica AI", "url": "https://arstechnica.com/ai/feed/", "category": "Media & Tech", "lang": "en", "max_items": 8},
     {"name": "MIT Tech Review", "url": "https://www.technologyreview.com/feed/", "category": "Media & Tech", "lang": "en", "max_items": 12, "ai_filter": True},
 
-    # Ricerca Accademica
+    # Ricerca Accademica (senza arXiv)
     {"name": "MIT News AI", "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml", "category": "Ricerca", "lang": "en", "max_items": 8},
     {"name": "BAIR Berkeley", "url": "https://bair.berkeley.edu/blog/feed.xml", "category": "Ricerca", "lang": "en", "max_items": 6},
-    {"name": "arXiv cs.AI", "url": "https://rss.arxiv.org/rss/cs.AI", "category": "Ricerca", "lang": "en", "max_items": 8},
 ]
 
-AI_KEYWORDS = re.compile(
-    r"\b(ai|ia|i\.a\.|intelligenza artificiale|artificial intelligence|llm|chatgpt|gpt|gemini|"
+# Solo maiuscolo per AI/IA/I.A. (evita la preposizione italiana "ai")
+AI_ACRONYMS = re.compile(r"(?<![A-Za-zÀ-ÖØ-öø-ÿ])(?:AI|IA|I\.A\.|LLM)(?![A-Za-zÀ-ÖØ-öø-ÿ])")
+
+AI_TERMS = re.compile(
+    r"\b(intelligenza artificiale|artificial intelligence|chatgpt|gpt-\d|gpt|gemini|"
     r"claude|openai|anthropic|deepmind|copilot|perplexity|grok|machine learning|"
-    r"deep learning|reti neurali|neural|nvidia|agenti|agent|agents|robotics|robotica|"
-    r"deepseek|mistral|llama)\b",
+    r"deep learning|reti neurali|ai generativa|ia generativa|generative ai|"
+    r"deepseek|mistral|llama|midjourney|notebooklm|agenti ai|ai agents)\b",
     re.IGNORECASE,
 )
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AI-News-Hub-Bot/1.0)"}
+OFF_TOPIC_TITLE = re.compile(
+    r"\b(gioco|giochi|videogioco|videogiochi|gaming|gamer|playstation|ps4|ps5|xbox|"
+    r"nintendo|switch|steam|epic games|fortnite|call of duty|fifa|ea sports|"
+    r"dlss|geforce|gameplay|walkthrough|esports|offerta|offerte|sconto|sconti|"
+    r"volantino|prezzo minimo)\b",
+    re.IGNORECASE,
+)
+
+REMOVED_SOURCES = {"arXiv cs.AI"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; Neura-Wire-Bot/1.0)"}
 GTX_URL = "https://translate.googleapis.com/translate_a/single"
+
+
+def is_ai_article(title: str, summary: str) -> bool:
+    if OFF_TOPIC_TITLE.search(title):
+        return False
+    text = f"{title} {summary}"
+    return bool(AI_ACRONYMS.search(text) or AI_TERMS.search(text))
 
 
 def clean_html(raw_html: str, max_len: int = 260) -> str:
@@ -190,6 +208,7 @@ def translate_articles_batch(articles: list[dict]) -> int:
 def main():
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
     now_rome = datetime.now(ROME_TZ)
+    filtered_feed_names = {f["name"] for f in FEEDS if f.get("ai_filter")}
 
     known_cache = {}
     for fpath in sorted(ARCHIVE_DIR.glob("*.json"), reverse=True)[:7]:
@@ -227,10 +246,8 @@ def main():
                 raw_summary = entry["content"][0].get("value", "")
             summary_clean = clean_html(raw_summary, max_len=240)
 
-            if feed_cfg.get("ai_filter"):
-                haystack = f"{raw_title} {summary_clean}"
-                if not AI_KEYWORDS.search(haystack):
-                    continue
+            if feed_cfg.get("ai_filter") and not is_ai_article(raw_title, summary_clean):
+                continue
 
             pub_dt = parse_date(entry)
             if pub_dt > now_rome + timedelta(hours=2):
@@ -314,6 +331,32 @@ def main():
         day_data = load_json(fpath, {})
         d_str = day_data.get("date") or fpath.stem
         arts = day_data.get("articles", [])
+        if not arts:
+            continue
+
+        # Pulizia retroattiva da arXiv e da articoli fuori tema delle fonti filtrate
+        cleaned_arts = []
+        removed = False
+        for art in arts:
+            src = art.get("source")
+            if src in REMOVED_SOURCES:
+                removed = True
+                continue
+            if src in filtered_feed_names:
+                t_check = art.get("title_en") or art.get("title", "")
+                s_check = art.get("summary_en") or art.get("summary", "")
+                if not is_ai_article(t_check, s_check):
+                    removed = True
+                    continue
+            cleaned_arts.append(art)
+
+        if removed:
+            arts = cleaned_arts
+            day_data["articles"] = arts
+            day_data["count"] = len(arts)
+            day_data["updated_at"] = now_rome.isoformat()
+            save_json(fpath, day_data)
+
         if not arts:
             continue
 
