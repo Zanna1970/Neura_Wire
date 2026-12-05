@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-05T02:04:07.914954+01:00",
-  "count": 68,
+  "updated_at": "2026-12-05T16:46:13.057613+01:00",
+  "count": 69,
   "articles": [
     {
       "id": "92c8a776335a37be",
@@ -836,6 +836,21 @@
       "summary": "Abbiamo preso 48 documenti CS pubblicati, cancellato il contributo chiave di ciascuno dal proprio archivio e chiesto agli agenti di frontiera di riscriverlo meglio di quanto hanno fatto gli autori. Il miglior agente ce la fa con 28 di loro. I primi tre sono all'interno di un...",
       "summary_en": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a...",
       "image": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
+      "source": "BAIR Berkeley",
+      "category": "Ricerca",
+      "lang": "en",
+      "published_at": "2026-12-02T10:00:00+01:00",
+      "date": "2026-12-02",
+      "translated": true
+    },
+    {
+      "id": "34f75bef3386272f",
+      "title": "Come sbucciare con un coltello: allineare la manipolazione a grana fine con le preferenze umane",
+      "title_en": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+      "summary": "Molte attività essenziali di manipolazione robotica – dalla preparazione del cibo alla chirurgia e all’artigianato – rimangono ostinatamente fuori dalla portata dei sistemi autonomi. Cosa rende questi compiti così difficili? A differenza delle operazioni standard (es.",
+      "summary_en": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g....",
+      "image": "https://bair.berkeley.edu/static/blog/peel/pipeline.png",
       "source": "BAIR Berkeley",
       "category": "Ricerca",
       "lang": "en",

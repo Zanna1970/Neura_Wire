@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-05T02:04:07.914954+01:00",
-  "count": 66,
+  "updated_at": "2026-12-05T16:46:13.057613+01:00",
+  "count": 67,
   "articles": [
     {
       "id": "ab09283efa5ed0ce",
@@ -825,6 +825,21 @@
       "category": "Italia",
       "lang": "it",
       "published_at": "2026-12-03T10:09:50+01:00",
+      "date": "2026-12-03",
+      "translated": true
+    },
+    {
+      "id": "519edb7577475dd8",
+      "title": "Elimina il documento, batti gli autori: ti presentiamo FrontierCS 2",
+      "title_en": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "summary": "FrontierCS 2 è un punto di riferimento di 48 attività di ricerca e sviluppo a tempo indeterminato in 13 aree dell'informatica, tra cui sistemi ML, HPC, database, crittografia e robotica. Ogni attività è costruita a partire da un articolo pubblicato: eliminiamo il...",
+      "summary_en": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the...",
+      "image": "https://bair.berkeley.edu/static/blog/fcs2/task-square.png",
+      "source": "BAIR Berkeley",
+      "category": "Ricerca",
+      "lang": "en",
+      "published_at": "2026-12-03T10:00:00+01:00",
       "date": "2026-12-03",
       "translated": true
     },

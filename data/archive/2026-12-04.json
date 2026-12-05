@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-05T02:04:07.914954+01:00",
-  "count": 42,
+  "updated_at": "2026-12-05T16:46:13.057613+01:00",
+  "count": 43,
   "articles": [
     {
       "id": "805c523ed4bf278e",
@@ -510,6 +510,21 @@
       "category": "Italia",
       "lang": "it",
       "published_at": "2026-12-04T10:15:57+01:00",
+      "date": "2026-12-04",
+      "translated": true
+    },
+    {
+      "id": "449d84f70bd001f1",
+      "title": "BAIR al NeurIPS 2026",
+      "title_en": "BAIR at NeurIPS 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+      "summary": "La Conferenza sui sistemi neurali di elaborazione delle informazioni (NeurIPS) si svolgerà dal 6 al 12 dicembre 2026 a Sydney, in Australia, con siti satellite ad Atlanta e Parigi dal 9 al 13 dicembre. I docenti, i dottorandi e gli studenti del BAIR saranno...",
+      "summary_en": "The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be...",
+      "image": "https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg",
+      "source": "BAIR Berkeley",
+      "category": "Ricerca",
+      "lang": "en",
+      "published_at": "2026-12-04T10:00:00+01:00",
       "date": "2026-12-04",
       "translated": true
     },

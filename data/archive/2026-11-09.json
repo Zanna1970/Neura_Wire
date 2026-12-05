@@ -1,7 +1,7 @@
 {
   "date": "2026-11-09",
-  "updated_at": "2026-12-05T02:04:07.914954+01:00",
-  "count": 6,
+  "updated_at": "2026-12-05T16:46:13.057613+01:00",
+  "count": 7,
   "articles": [
     {
       "id": "8827aad4505e69ef",
@@ -56,6 +56,21 @@
       "summary": "La Conference on Robot Learning (CoRL) si svolgerà dal 9 al 12 novembre 2026 ad Austin, in Texas. I docenti, i dottorandi e gli studenti del BAIR presenteranno la ricerca in varie sessioni, incluso un keynote sull'inizio della carriera del professor Negar Mehr....",
       "summary_en": "The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr....",
       "image": "",
+      "source": "BAIR Berkeley",
+      "category": "Ricerca",
+      "lang": "en",
+      "published_at": "2026-11-09T10:00:00+01:00",
+      "date": "2026-11-09",
+      "translated": true
+    },
+    {
+      "id": "0c34cfcf3c5c82a9",
+      "title": "BAIR al CoRL 2026",
+      "title_en": "BAIR at CoRL 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+      "summary": "La Conference on Robot Learning (CoRL) si svolgerà dal 9 al 12 novembre 2026 ad Austin, in Texas. I docenti, i dottorandi e gli studenti del BAIR presenteranno la ricerca in varie sessioni, incluso un keynote sull'inizio della carriera del professor Negar Mehr....",
+      "summary_en": "The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr....",
+      "image": "https://bair.berkeley.edu/static/blog/bair-at-corl-2026/cover.jpg",
       "source": "BAIR Berkeley",
       "category": "Ricerca",
       "lang": "en",
