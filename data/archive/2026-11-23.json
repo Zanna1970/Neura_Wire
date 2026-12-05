@@ -1,6 +1,6 @@
 {
   "date": "2026-11-23",
-  "updated_at": "2026-12-04T22:07:21.809439+01:00",
+  "updated_at": "2026-12-05T02:04:07.914954+01:00",
   "count": 55,
   "articles": [
     {
@@ -140,10 +140,10 @@
     },
     {
       "id": "dfa0b937d567023b",
-      "title": "Many languages, one common neural code",
+      "title": "Molte lingue, un unico codice neurale comune",
       "title_en": "Many languages, one common neural code",
       "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
-      "summary": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
+      "summary": "Analizzando i parlanti di 21 lingue, uno studio del MIT utilizzando l’intelligenza artificiale multilingue ha scoperto che il cervello umano può rappresentare il significato più o meno allo stesso modo.",
       "summary_en": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-mcgovern-languages.jpg?itok=wMLbQvpF",
       "source": "MIT News AI",
@@ -151,7 +151,7 @@
       "lang": "en",
       "published_at": "2026-11-23T22:15:00+01:00",
       "date": "2026-11-23",
-      "translated": false
+      "translated": true
     },
     {
       "id": "b6aa410db677fb56",
@@ -335,10 +335,10 @@
     },
     {
       "id": "d6fdac3c20f42b84",
-      "title": "A more tailored Google Search that’s uniquely yours",
+      "title": "Una ricerca Google più personalizzata e unicamente tua",
       "title_en": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
+      "summary": "Barra di ricerca di Google con il testo \"Intelligenza personale\" circondato dalle icone del logo Google Wallet, Google Drive, Gmail, Google Foto, Google Calendar e Google G",
       "summary_en": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -346,14 +346,14 @@
       "lang": "en",
       "published_at": "2026-11-23T18:00:00+01:00",
       "date": "2026-11-23",
-      "translated": false
+      "translated": true
     },
     {
       "id": "3ffa5c39e01e3431",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "title": "Trovare algoritmi quantistici più veloci con agenti e verifica formale",
       "title_en": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "summary": "Utilizzo di team di agenti e verifica formale per migliorare gli algoritmi quantistici per la fusione e la chimica.",
       "summary_en": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind",
@@ -361,7 +361,7 @@
       "lang": "en",
       "published_at": "2026-11-23T17:59:40+01:00",
       "date": "2026-11-23",
-      "translated": false
+      "translated": true
     },
     {
       "id": "3e04281a8147d9d1",

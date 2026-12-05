@@ -1,6 +1,6 @@
 {
   "date": "2026-11-11",
-  "updated_at": "2026-12-04T22:07:21.809439+01:00",
+  "updated_at": "2026-12-05T02:04:07.914954+01:00",
   "count": 13,
   "articles": [
     {
@@ -63,10 +63,10 @@
     },
     {
       "id": "833534b672b8daa3",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "title": "AlphaGenome 2: decifrare il modo in cui le cellule leggono il DNA per comprendere meglio la malattia",
       "title_en": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
       "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "summary": "Predire in che modo le sequenze di DNA e le loro variazioni influiscono su specifici tipi di cellule umane e malattie.",
       "summary_en": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
       "image": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind",
@@ -74,7 +74,7 @@
       "lang": "en",
       "published_at": "2026-11-11T16:00:15+01:00",
       "date": "2026-11-11",
-      "translated": false
+      "translated": true
     },
     {
       "id": "b5b225f8da047fd6",

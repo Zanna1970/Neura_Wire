@@ -1,14 +1,29 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04T22:07:21.809439+01:00",
-  "count": 40,
+  "updated_at": "2026-12-05T02:04:07.914954+01:00",
+  "count": 42,
   "articles": [
     {
+      "id": "805c523ed4bf278e",
+      "title": "TSMC aggiunge 100 miliardi di dollari alla fabbrica dell'Arizona perché tutti hanno sete di patatine",
+      "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "Vuoi delle patatine? TSMC verserà altri 100 miliardi di dollari nella sua nuova fabbrica di chip in Arizona.",
+      "summary_en": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-04T23:07:35+01:00",
+      "date": "2026-12-04",
+      "translated": true
+    },
+    {
       "id": "01d91e532b58ddf3",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "title": "OpenAI sta limitando i suoi valutatori indipendenti, afferma il dirigente di Apollo Research",
       "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "summary": "Il progetto pilota di OpenAI per ospitare valutatori indipendenti nel suo laboratorio sta già incontrando reclami.",
       "summary_en": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
       "image": "",
       "source": "TechCrunch AI",
@@ -16,14 +31,14 @@
       "lang": "en",
       "published_at": "2026-12-04T22:02:42+01:00",
       "date": "2026-12-04",
-      "translated": false
+      "translated": true
     },
     {
       "id": "7de95de3e09f202a",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "title": "Startup di robot-soldato implode dopo il licenziamento del co-fondatore, mancate buste paga",
       "title_en": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "summary": "La causa del cofondatore accusa l’amministratore delegato della Fondazione di essere un “truffatore seriale”.",
       "summary_en": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
       "source": "Ars Technica AI",
@@ -31,14 +46,14 @@
       "lang": "en",
       "published_at": "2026-12-04T21:37:49+01:00",
       "date": "2026-12-04",
-      "translated": false
+      "translated": true
     },
     {
       "id": "f2210d108895ddba",
-      "title": "Ars Live: How to make sure AI benefits society",
+      "title": "Ars Live: come garantire che l'intelligenza artificiale avvantaggi la società",
       "title_en": "Ars Live: How to make sure AI benefits society",
       "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "summary": "Unisciti a noi per una chiacchierata con Alondra Nelson, che ha contribuito a sviluppare una Carta dei diritti dell'IA.",
       "summary_en": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
       "source": "Ars Technica AI",
@@ -46,14 +61,14 @@
       "lang": "en",
       "published_at": "2026-12-04T20:48:39+01:00",
       "date": "2026-12-04",
-      "translated": false
+      "translated": true
     },
     {
       "id": "d62c8719f3858e8c",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "title": "La testimonianza di Jensen Huang ha reso il pasticcio di Nvidia molto più grande",
       "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "summary": "Jensen Huang è andato a Capitol Hill per stroncare una storia di contrabbando di chip e ha avuto l'effetto opposto.",
       "summary_en": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
       "image": "",
       "source": "TechCrunch AI",
@@ -61,14 +76,14 @@
       "lang": "en",
       "published_at": "2026-12-04T19:52:15+01:00",
       "date": "2026-12-04",
-      "translated": false
+      "translated": true
     },
     {
       "id": "215836d68b712716",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "title": "Trump si sta ribellando a Jensen Huang – o no?",
       "title_en": "Trump is flip-flopping on Jensen Huang — or is he?",
       "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking...",
+      "summary": "Il presidente Donald Trump resta fedele al tormentato CEO di Nvidia Jensen Huang, per ora. Venerdì mattina, dopo due giorni di interrogatorio di Huang davanti alla Commissione bancaria del Senato, Trump ha detto ai giornalisti che era uscito dalle udienze pensando...",
       "summary_en": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking...",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge AI",
@@ -76,7 +91,7 @@
       "lang": "en",
       "published_at": "2026-12-04T19:45:03+01:00",
       "date": "2026-12-04",
-      "translated": false
+      "translated": true
     },
     {
       "id": "c0b7fa63ab84e926",
@@ -155,10 +170,10 @@
     },
     {
       "id": "7dd96501f27b5a89",
-      "title": "Expanding AI access for California’s public servants",
+      "title": "Ampliare l’accesso all’intelligenza artificiale per i dipendenti pubblici della California",
       "title_en": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "summary": "Le agenzie locali e statali della California idonee possono ottenere ChatGPT Enterprise senza costi mensili della piattaforma per utente e con uno sconto del 50% sull'utilizzo. Scopri come richiedere un preventivo.",
       "summary_en": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "image": "",
       "source": "OpenAI News",
@@ -166,7 +181,7 @@
       "lang": "en",
       "published_at": "2026-12-04T17:00:00+01:00",
       "date": "2026-12-04",
-      "translated": false
+      "translated": true
     },
     {
       "id": "0a891c370a984885",
@@ -582,6 +597,21 @@
       "summary_en": "",
       "image": "",
       "source": "Hugging Face",
+      "category": "Laboratori",
+      "lang": "en",
+      "published_at": "2026-12-04T01:00:00+01:00",
+      "date": "2026-12-04",
+      "translated": true
+    },
+    {
+      "id": "d5586bff1aad9fb6",
+      "title": "Sierra completa 3 mesi di lavoro in 2 giorni con Codex",
+      "title_en": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra utilizza Codex per creare e scalare una piattaforma di intelligenza artificiale interna che aiuta i dipendenti a trovare risposte, prepararsi per le riunioni, spedire codici e altro ancora.",
+      "summary_en": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "image": "",
+      "source": "OpenAI News",
       "category": "Laboratori",
       "lang": "en",
       "published_at": "2026-12-04T01:00:00+01:00",
