@@ -1,6 +1,6 @@
 {
   "date": "2026-11-23",
-  "updated_at": "2026-12-06T01:14:30.073776+01:00",
+  "updated_at": "2026-12-06T16:47:58.533623+01:00",
   "count": 55,
   "articles": [
     {
@@ -338,7 +338,7 @@
       "title": "Una ricerca Google più personalizzata e unicamente tua",
       "title_en": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "summary": "Barra di ricerca di Google con il testo \"Intelligenza personale\" circondato dalle icone del logo Google Wallet, Google Drive, Gmail, Google Foto, Google Calendar e Google G",
+      "summary": "Barra di ricerca di Google con il testo \"Personal Intelligence\" circondato dalle icone del logo Google Wallet, Google Drive, Gmail, Google Foto, Google Calendar e Google G",
       "summary_en": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp",
       "source": "Google AI Blog",

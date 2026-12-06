@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T16:47:58.533623+01:00",
+  "count": 4,
+  "articles": [
+    {
+      "id": "d8f70100c3dd094d",
+      "title": "Blaise Metreweli (MI6): cyberattacchi AI molto probabili",
+      "title_en": "Blaise Metreweli (MI6): cyberattacchi AI molto probabili",
+      "url": "https://www.punto-informatico.it/blaise-metreweli-mi6-cyberattacchi-ai-molto-probabili/",
+      "summary": "Blaise Metreweli (capo dell'MI6) ha evidenziato i rischi derivanti dall'uso dell'AI, tra cui la possibile interruzione dei servizi con cyberattacchi. The post Blaise Metreweli (MI6): cyberattacchi AI molto probabili appeared first on...",
+      "summary_en": "Blaise Metreweli (capo dell'MI6) ha evidenziato i rischi derivanti dall'uso dell'AI, tra cui la possibile interruzione dei servizi con cyberattacchi. The post Blaise Metreweli (MI6): cyberattacchi AI molto probabili appeared first on...",
+      "image": "https://www.punto-informatico.it/app/uploads/2026/12/MI6.jpg",
+      "source": "Punto Informatico",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-06T11:54:36+01:00",
+      "date": "2026-12-06",
+      "translated": true
+    },
+    {
+      "id": "4ce3289fd59861ff",
+      "title": "Ho creato un'app con l'AI, ma pubblicarla è un'altra storia | Parte 4",
+      "title_en": "Ho creato un'app con l'AI, ma pubblicarla è un'altra storia | Parte 4",
+      "url": "https://www.hdblog.it/android/speciali/n679354/foldrive-ai-play-store-parte-4/",
+      "summary": "Dallo sviluppo con l'AI ai test per il Play Store: Foldrive affronta la prova più difficile.",
+      "summary_en": "Dallo sviluppo con l'AI ai test per il Play Store: Foldrive affronta la prova più difficile.",
+      "image": "https://hd2.tudocdn.net/1390309?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-06T10:55:00+01:00",
+      "date": "2026-12-06",
+      "translated": true
+    },
+    {
+      "id": "f0658750d3579c51",
+      "title": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
+      "title_en": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
+      "url": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
+      "summary": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia appeared first on...",
+      "summary_en": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia appeared first on...",
+      "image": "https://www.punto-informatico.it/app/uploads/2026/12/Anthropic-OpenAI.jpg",
+      "source": "Punto Informatico",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-06T10:40:22+01:00",
+      "date": "2026-12-06",
+      "translated": true
+    },
+    {
+      "id": "6bd8015541006cb7",
+      "title": "Crittografia, OpenAI e Anthropic scoprono debolezze, stretta sui modelli",
+      "title_en": "Crittografia, OpenAI e Anthropic scoprono debolezze, stretta sui modelli",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/crittografia-openai-e-anthropic-scoprono-debolezze-stretta-sui-modelli/",
+      "summary": "OpenAI e Anthropic confermano scoperte indipendenti sulla crittografia grazie a modelli AI non pubblici. I laboratori limitano l’accesso alla ricerca, anticipano la migrazione post-quantum al 2027 e aprono il dibattito sulla...",
+      "summary_en": "OpenAI e Anthropic confermano scoperte indipendenti sulla crittografia grazie a modelli AI non pubblici. I laboratori limitano l’accesso alla ricerca, anticipano la migrazione post-quantum al 2027 e aprono il dibattito sulla...",
+      "image": "",
+      "source": "AI4Business",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-06T10:34:27+01:00",
+      "date": "2026-12-06",
+      "translated": true
+    }
+  ]
+}
