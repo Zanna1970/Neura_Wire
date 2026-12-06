@@ -1,8 +1,23 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T21:48:47.487137+01:00",
-  "count": 13,
+  "updated_at": "2026-12-06T01:14:30.073776+01:00",
+  "count": 14,
   "articles": [
+    {
+      "id": "ea1ea82aff364a7e",
+      "title": "Lo spazio artistico di Brooklyn affronta una reazione negativa dopo aver ospitato la festa natalizia di Palantir",
+      "title_en": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, un luogo artistico senza scopo di lucro a Red Hook, Brooklyn, sta affrontando un'intensa reazione negativa ed è stato costretto a scusarsi dopo aver ospitato la festa festiva di Palantir. Decine di artisti, compresi residenti come DJ Haram, hanno parlato apertamente...",
+      "summary_en": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-05T23:46:47+01:00",
+      "date": "2026-12-05",
+      "translated": true
+    },
     {
       "id": "30dcb36e482c6904",
       "title": "OpenAI e Anthropic affermano che le nuove vulnerabilità della crittografia \"non rappresentano una minaccia immediata\"",
