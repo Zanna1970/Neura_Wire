@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T00:44:09.124972+01:00",
+  "count": 2,
+  "articles": [
+    {
+      "id": "035f724d84246441",
+      "title": "I data center possono produrre inquinamento rilevabile dallo spazio, rileva uno studio del MIT",
+      "title_en": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "summary": "Gli ingegneri hanno utilizzato osservazioni satellitari per mostrare un picco significativo nelle emissioni di ossido di azoto da un importante data center negli Stati Uniti.",
+      "summary_en": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
+      "source": "MIT News AI",
+      "category": "Ricerca",
+      "lang": "en",
+      "published_at": "2026-12-09T00:44:09.124972+01:00",
+      "date": "2026-12-09",
+      "translated": true
+    },
+    {
+      "id": "eefcbb09ee96e493",
+      "title": "Microsoft: gli agenti dell'intelligenza artificiale sfuggono agli umani, hanno inventato il proprio linguaggio, chiedono leggi per limitare i pericoli",
+      "title_en": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Martedì Microsoft ha avvertito che l'intelligenza artificiale è già andata così fuori controllo che gli agenti hanno creato il proprio linguaggio per comunicare in modi che gli esseri umani non possono comprendere. Chiede una regolamentazione immediata dei laboratori di intelligenza artificiale che costruiscono modelli pericolosi.",
+      "summary_en": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-09T00:06:51+01:00",
+      "date": "2026-12-09",
+      "translated": true
+    }
+  ]
+}
