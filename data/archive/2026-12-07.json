@@ -1,8 +1,38 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T20:54:59.758461+01:00",
-  "count": 40,
+  "updated_at": "2026-12-08T03:29:09.181808+01:00",
+  "count": 42,
   "articles": [
+    {
+      "id": "25e08989eeb469a0",
+      "title": "L’accordo segreto di Nvidia con le autorità di regolamentazione di Pechino ha aiutato i laboratori cinesi di intelligenza artificiale a recuperare terreno",
+      "title_en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek ha affermato di aver utilizzato la tecnologia oggetto di un accordo segreto tra Nvidia e il governo cinese per addestrare un LLM di frontiera nel 2024.",
+      "summary_en": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-07T22:23:35+01:00",
+      "date": "2026-12-07",
+      "translated": true
+    },
+    {
+      "id": "99aa42efd920fcb4",
+      "title": "Suno vuole ridefinire ciò che conta come musica generata dall'intelligenza artificiale con una nuova etichetta",
+      "title_en": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "summary": "La nuova etichetta non indica che l'uso dell'intelligenza artificiale nel processo di creazione sia stato nullo o minimo.",
+      "summary_en": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-07T21:00:00+01:00",
+      "date": "2026-12-07",
+      "translated": true
+    },
     {
       "id": "ccd3bcffa5f19053",
       "title": "L'Iran afferma di aver catturato la nave drone americana che ha salvato il pilota dell'F-16 vicino allo Stretto di Hormuz",
