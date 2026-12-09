@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T00:44:09.124972+01:00",
-  "count": 88,
+  "updated_at": "2026-12-09T04:49:34.806466+01:00",
+  "count": 89,
   "articles": [
     {
       "id": "035f724d84246441",
@@ -13,7 +13,22 @@
       "source": "MIT News AI",
       "category": "Ricerca",
       "lang": "en",
-      "published_at": "2026-12-09T00:44:09.124972+01:00",
+      "published_at": "2026-12-09T04:49:34.806466+01:00",
+      "date": "2026-12-09",
+      "translated": true
+    },
+    {
+      "id": "b7aa5b4a163e9dae",
+      "title": "La mega fusione Tesla-SpaceX di Elon Musk non avrebbe mai avuto senso",
+      "title_en": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "summary": "Un intero elenco di ragioni ha ucciso la fusione. Anche così, queste aziende continueranno ad avvicinarsi.",
+      "summary_en": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-09T00:54:44+01:00",
       "date": "2026-12-09",
       "translated": true
     },
