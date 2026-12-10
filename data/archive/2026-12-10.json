@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T04:30:30.689599+01:00",
+  "count": 3,
+  "articles": [
+    {
+      "id": "aca9324069f97c06",
+      "title": "Niente intende essere più di uno sfidante nel campo dei dispositivi indossabili basati sull'intelligenza artificiale, afferma Carl Pei",
+      "title_en": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "summary": "Pei ha affermato che Nothing non è ancora un'azienda nativa dell'intelligenza artificiale nei suoi processi e vuole che si muova più velocemente.",
+      "summary_en": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-10T03:00:00+01:00",
+      "date": "2026-12-10",
+      "translated": true
+    },
+    {
+      "id": "157522e8de9b10b3",
+      "title": "Nvidia ha appena emesso una serie di nuovi avvertimenti sui problemi con la sua attività",
+      "title_en": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "summary": "Il 10-Q ufficiale di Nvidia era pieno di avvertimenti e ammissioni sui suoi problemi aziendali, che andavano dalla conformità delle esportazioni alle vendite in Cina ai problemi del neocloud.",
+      "summary_en": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-10T01:38:14+01:00",
+      "date": "2026-12-10",
+      "translated": true
+    },
+    {
+      "id": "55fc62274a1356a0",
+      "title": "OpenAI afferma che ChatGPT ha nuovi interventi per le conversazioni che comportano un “rischio di violenza” verso gli altri",
+      "title_en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "summary": "OpenAI ha dettagliato nuove misure di salvaguardia in ChatGPT per intervenire nelle conversazioni che \"mostrano un interesse persistente e preoccupante per la violenza\", inclusi avvisi automatizzati in chat, fine delle conversazioni e sospensione dell'accesso agli account degli utenti. Afferma...",
+      "summary_en": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-10T00:19:04+01:00",
+      "date": "2026-12-10",
+      "translated": true
+    }
+  ]
+}
