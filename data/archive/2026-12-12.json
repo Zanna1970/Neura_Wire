@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T00:43:39.133936+01:00",
+  "count": 1,
+  "articles": [
+    {
+      "id": "bf81f85f80fb0163",
+      "title": "Il SynthID Detector di Google sta ora controllando i metadati C2PA",
+      "title_en": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Ora il SynthID Detector di Google può anche individuare le credenziali dei contenuti C2PA, per contrassegnare più istanze di contenuti multimediali generati o modificati dall'intelligenza artificiale e fornire informazioni su come sono stati realizzati. SynthID è un approccio di filigrana sviluppato da Google che può...",
+      "summary_en": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-12T00:13:05+01:00",
+      "date": "2026-12-12",
+      "translated": true
+    }
+  ]
+}
