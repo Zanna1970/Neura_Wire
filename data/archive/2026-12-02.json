@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-11T00:06:13.415364+01:00",
+  "updated_at": "2026-12-11T07:05:02.848117+01:00",
   "count": 69,
   "articles": [
     {
@@ -848,7 +848,7 @@
       "title": "Come sbucciare con un coltello: allineare la manipolazione a grana fine con le preferenze umane",
       "title_en": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
       "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
-      "summary": "Molte attività essenziali di manipolazione robotica – dalla preparazione del cibo alla chirurgia e all’artigianato – rimangono ostinatamente fuori dalla portata dei sistemi autonomi. Cosa rende questi compiti così difficili? A differenza delle operazioni standard (es....",
+      "summary": "Molte attività essenziali di manipolazione robotica – dalla preparazione del cibo alla chirurgia e all’artigianato – rimangono ostinatamente fuori dalla portata dei sistemi autonomi. Cosa rende questi compiti così difficili? A differenza delle operazioni standard (es.",
       "summary_en": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g....",
       "image": "https://bair.berkeley.edu/static/blog/peel/pipeline.png",
       "source": "BAIR Berkeley",

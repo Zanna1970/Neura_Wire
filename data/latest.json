@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-11T00:06:13.415364+01:00",
+  "updated_at": "2026-12-11T07:05:02.848117+01:00",
   "count": 90,
   "articles": [
+    {
+      "id": "011107cbb7b9664c",
+      "title": "Le azioni di Nvidia restituiscono completamente il rialzo di Huang",
+      "title_en": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "summary": "Jensen Huang ha ricevuto un benvenuto da eroe il 23 novembre. Meno di tre settimane dopo, le azioni di Nvidia hanno restituito praticamente tutti i guadagni che ne derivavano.",
+      "summary_en": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-11T01:55:42+01:00",
+      "date": "2026-12-11",
+      "translated": true
+    },
     {
       "id": "9d5126d864ba81b8",
       "title": "Il primo grande aggiornamento di HomeView ti consente di chattare con assistenti AI come ChatGPT e Claude",
@@ -1334,21 +1349,6 @@
       "category": "Media & Tech",
       "lang": "en",
       "published_at": "2026-12-09T17:30:00+01:00",
-      "date": "2026-12-09",
-      "translated": true
-    },
-    {
-      "id": "4af3138970a9b15c",
-      "title": "Un sensore AI può capire dal nulla quando qualcuno sta assumendo un antidepressivo",
-      "title_en": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-      "summary": "Un modello di intelligenza artificiale del MIT CSAIL rileva segni di uso di antidepressivi dalla respirazione durante il sonno, il che potrebbe aiutare i medici a individuare un errore nel trattamento prima che i sintomi ritornino.",
-      "summary_en": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
-      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_",
-      "source": "MIT News AI",
-      "category": "Ricerca",
-      "lang": "en",
-      "published_at": "2026-12-09T17:25:00+01:00",
       "date": "2026-12-09",
       "translated": true
     }
