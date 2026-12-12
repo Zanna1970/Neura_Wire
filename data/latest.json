@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-12T07:02:40.139352+01:00",
+  "updated_at": "2026-12-12T10:44:50.561847+01:00",
   "count": 90,
   "articles": [
+    {
+      "id": "566110b90c49992a",
+      "title": "Gemini sposta in basso il tasto Nuova chat su Android e iPhone",
+      "title_en": "Gemini sposta in basso il tasto Nuova chat su Android e iPhone",
+      "url": "https://www.hdblog.it/google/articoli/n679897/gemini-nuova-chat-in-basso-android-iphone/",
+      "summary": "Google ridisegna il pannello laterale di Gemini per rendere raggiungibile il tasto Nuova chat.",
+      "summary_en": "Google ridisegna il pannello laterale di Gemini per rendere raggiungibile il tasto Nuova chat.",
+      "image": "https://hd2.tudocdn.net/1391303?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-12T07:55:00+01:00",
+      "date": "2026-12-12",
+      "translated": true
+    },
     {
       "id": "6913132630c2d337",
       "title": "Il progetto più recente del co-fondatore di Zoox è un robot per le consegne che cambia forma",
@@ -1334,21 +1349,6 @@
       "category": "Italia",
       "lang": "it",
       "published_at": "2026-12-10T14:28:15+01:00",
-      "date": "2026-12-10",
-      "translated": true
-    },
-    {
-      "id": "79ef3913df7194ed",
-      "title": "Il download: una previsione apocalittica dell'intelligenza artificiale e la fine delle stazioni di servizio",
-      "title_en": "The Download: An AI doomsday forecast and the end of gas stations",
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "summary": "Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. Un rapporto storico prevede la fine dell’IA entro il 2030. Abbiamo verificato se è sulla buona strada Nell’aprile 2025, l’IA...",
-      "summary_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI...",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2025/03/mittechreview_scamcompounds_final_opener2.jpg?w=840",
-      "source": "MIT Tech Review",
-      "category": "Media & Tech",
-      "lang": "en",
-      "published_at": "2026-12-10T14:10:00+01:00",
       "date": "2026-12-10",
       "translated": true
     }

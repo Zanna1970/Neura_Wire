@@ -1,8 +1,23 @@
 {
   "date": "2026-12-12",
-  "updated_at": "2026-12-12T07:02:40.139352+01:00",
-  "count": 2,
+  "updated_at": "2026-12-12T10:44:50.561847+01:00",
+  "count": 3,
   "articles": [
+    {
+      "id": "566110b90c49992a",
+      "title": "Gemini sposta in basso il tasto Nuova chat su Android e iPhone",
+      "title_en": "Gemini sposta in basso il tasto Nuova chat su Android e iPhone",
+      "url": "https://www.hdblog.it/google/articoli/n679897/gemini-nuova-chat-in-basso-android-iphone/",
+      "summary": "Google ridisegna il pannello laterale di Gemini per rendere raggiungibile il tasto Nuova chat.",
+      "summary_en": "Google ridisegna il pannello laterale di Gemini per rendere raggiungibile il tasto Nuova chat.",
+      "image": "https://hd2.tudocdn.net/1391303?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-12T07:55:00+01:00",
+      "date": "2026-12-12",
+      "translated": true
+    },
     {
       "id": "6913132630c2d337",
       "title": "Il progetto più recente del co-fondatore di Zoox è un robot per le consegne che cambia forma",
