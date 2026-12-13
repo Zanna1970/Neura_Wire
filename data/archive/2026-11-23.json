@@ -1,6 +1,6 @@
 {
   "date": "2026-11-23",
-  "updated_at": "2026-12-13T05:49:36.489926+01:00",
+  "updated_at": "2026-12-13T08:37:42.243415+01:00",
   "count": 55,
   "articles": [
     {
@@ -350,10 +350,10 @@
     },
     {
       "id": "3ffa5c39e01e3431",
-      "title": "Trovare algoritmi quantistici più veloci con agenti e verifica formale",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
       "title_en": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "summary": "Utilizzo di team di agenti e verifica formale per migliorare gli algoritmi quantistici per la fusione e la chimica.",
+      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "summary_en": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind",
@@ -361,7 +361,7 @@
       "lang": "en",
       "published_at": "2026-11-23T17:59:40+01:00",
       "date": "2026-11-23",
-      "translated": true
+      "translated": false
     },
     {
       "id": "3e04281a8147d9d1",

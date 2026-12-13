@@ -1,6 +1,6 @@
 {
   "date": "2026-11-18",
-  "updated_at": "2026-12-13T05:49:36.489926+01:00",
+  "updated_at": "2026-12-13T08:37:42.243415+01:00",
   "count": 75,
   "articles": [
     {
@@ -50,7 +50,7 @@
     },
     {
       "id": "95da0fde7d56c751",
-      "title": "Presentazione di Gemini 4 Neon",
+      "title": "Introducing Gemini 4 Neon",
       "title_en": "Introducing Gemini 4 Neon",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "summary": "",
@@ -61,11 +61,11 @@
       "lang": "en",
       "published_at": "2026-11-18T22:35:43+01:00",
       "date": "2026-11-18",
-      "translated": true
+      "translated": false
     },
     {
       "id": "038b605491b0a4a8",
-      "title": "Presentazione di Gemini 4 Live e Gemini 4 Live Translate",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
       "title_en": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
       "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
       "summary": "",
@@ -76,7 +76,7 @@
       "lang": "en",
       "published_at": "2026-11-18T22:35:43+01:00",
       "date": "2026-11-18",
-      "translated": true
+      "translated": false
     },
     {
       "id": "734339654a32d098",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-13T05:49:36.489926+01:00",
+  "updated_at": "2026-12-13T08:37:42.243415+01:00",
   "count": 67,
   "articles": [
     {
@@ -140,10 +140,10 @@
     },
     {
       "id": "75e5dd0c4a7c72c1",
-      "title": "Presentazione delle istruzioni a metà conversazione nell'API Gemini",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
       "title_en": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary": "Istruzioni a metà conversazione e anteprima delle modifiche allo strumento",
+      "summary": "Mid-conversation instruction and tool changes preview",
       "summary_en": "Mid-conversation instruction and tool changes preview",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -151,7 +151,7 @@
       "lang": "en",
       "published_at": "2026-12-03T19:00:00+01:00",
       "date": "2026-12-03",
-      "translated": true
+      "translated": false
     },
     {
       "id": "e80007847ac4e2bd",
@@ -830,10 +830,10 @@
     },
     {
       "id": "519edb7577475dd8",
-      "title": "Elimina il documento, batti gli autori: ti presentiamo FrontierCS 2",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
       "title_en": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
       "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-      "summary": "FrontierCS 2 è un punto di riferimento di 48 attività di ricerca e sviluppo a tempo indeterminato in 13 aree dell'informatica, tra cui sistemi ML, HPC, database, crittografia e robotica. Ogni attività è costruita a partire da un articolo pubblicato: eliminiamo il...",
+      "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the...",
       "summary_en": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the...",
       "image": "https://bair.berkeley.edu/static/blog/fcs2/task-square.png",
       "source": "BAIR Berkeley",
@@ -841,7 +841,7 @@
       "lang": "en",
       "published_at": "2026-12-03T10:00:00+01:00",
       "date": "2026-12-03",
-      "translated": true
+      "translated": false
     },
     {
       "id": "716d345ccfe08f8d",
