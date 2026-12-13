@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at": "2026-12-13T08:37:42.243415+01:00",
+  "updated_at": "2026-12-13T22:55:49.183300+01:00",
   "count": 57,
   "articles": [
     {
@@ -260,7 +260,7 @@
     },
     {
       "id": "44bff40c9fe9a872",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "title": "CellGemma: prevedere le risposte cellulari per contribuire ad accelerare la ricerca sul cancro",
       "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "summary": "",
@@ -271,14 +271,14 @@
       "lang": "en",
       "published_at": "2026-12-01T18:01:46+01:00",
       "date": "2026-12-01",
-      "translated": false
+      "translated": true
     },
     {
       "id": "8865f1872d6a4d13",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "title": "Cura accurata dei dati scientifici e verifica delle citazioni con Google Antigravity",
       "title_en": "Accurate scientific data curation and citation verification with Google Antigravity",
       "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "summary": "Nuove personalizzazioni della letteratura scientifica per trasformare gli articoli in set di dati e manoscritti verificati.",
       "summary_en": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind",
@@ -286,7 +286,7 @@
       "lang": "en",
       "published_at": "2026-12-01T17:58:29+01:00",
       "date": "2026-12-01",
-      "translated": false
+      "translated": true
     },
     {
       "id": "ede7166c99e26414",
