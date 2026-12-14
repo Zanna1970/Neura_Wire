@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T09:02:06.451202+01:00",
+  "count": 5,
+  "articles": [
+    {
+      "id": "b82c6a72f0035bae",
+      "title": "Dietro un assistente AI c’è una storia di dati: perché riguarda chi lo compra",
+      "title_en": "Dietro un assistente AI c’è una storia di dati: perché riguarda chi lo compra",
+      "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/dietro-un-assistente-ai-ce-una-storia-di-dati-perche-riguarda-chi-lo-compra/",
+      "summary": "Un’impresa che acquista un assistente AI deve valutare anche la storia dei dati usati per costruirlo. Le indicazioni dell’EDPB sul web scraping aiutano a individuare le verifiche sulla filiera, i limiti della raccolta e le clausole...",
+      "summary_en": "Un’impresa che acquista un assistente AI deve valutare anche la storia dei dati usati per costruirlo. Le indicazioni dell’EDPB sul web scraping aiutano a individuare le verifiche sulla filiera, i limiti della raccolta e le clausole...",
+      "image": "",
+      "source": "Agenda Digitale",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-14T08:48:00+01:00",
+      "date": "2026-12-14",
+      "translated": true
+    },
+    {
+      "id": "b99a61182bd795b6",
+      "title": "Lavoro e risorse umane: tra opportunità e paradossi, così l’AI cambia le regole",
+      "title_en": "Lavoro e risorse umane: tra opportunità e paradossi, così l’AI cambia le regole",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-hr/lavoro-e-risorse-umane-tra-opportunita-e-paradossi-cosi-lai-cambia-le-regole/",
+      "summary": "La sfida principale per imprese e manager non riguarda la tecnologia in sé, ma il modo in cui viene ri-organizzato e svolto il lavoro. Chiara Valdata, people director di SD Worx Italia, indica quattro tendenze HR che segneranno il 2027....",
+      "summary_en": "La sfida principale per imprese e manager non riguarda la tecnologia in sé, ma il modo in cui viene ri-organizzato e svolto il lavoro. Chiara Valdata, people director di SD Worx Italia, indica quattro tendenze HR che segneranno il 2027....",
+      "image": "",
+      "source": "AI4Business",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-14T08:30:00+01:00",
+      "date": "2026-12-14",
+      "translated": true
+    },
+    {
+      "id": "37ee1bb9644417b1",
+      "title": "Governance di Anthropic: la scommessa di bilanciare il potere nell’AI",
+      "title_en": "Governance di Anthropic: la scommessa di bilanciare il potere nell’AI",
+      "url": "https://www.agendadigitale.eu/cultura-digitale/governance-di-anthropic-la-scommessa-di-bilanciare-il-potere-nellai/",
+      "summary": "La governance di Anthropic divide il potere fra trust indipendente, fondatori e dipendenti. Il costituzionalista di Harvard Noah Feldman ne spiega la logica a Decoder: il confronto con Meta e OpenAI mostra come le regole societarie...",
+      "summary_en": "La governance di Anthropic divide il potere fra trust indipendente, fondatori e dipendenti. Il costituzionalista di Harvard Noah Feldman ne spiega la logica a Decoder: il confronto con Meta e OpenAI mostra come le regole societarie...",
+      "image": "",
+      "source": "Agenda Digitale",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-14T08:11:00+01:00",
+      "date": "2026-12-14",
+      "translated": true
+    },
+    {
+      "id": "a34daa27e3e80e2c",
+      "title": "Amodei (Anthropic): Ai è imprevedibile, non sappiamo cosa accada nei modelli",
+      "title_en": "Amodei (Anthropic): Ai è imprevedibile, non sappiamo cosa accada nei modelli",
+      "url": "https://www.ilsole24ore.com/art/amodei-anthropic-e-imprevedibile-non-sappiamo-cosa-accada-modelli-AJNJMNlC",
+      "summary": "Intervenendo al programma ’60 Minutes’ della Cbs News il Ceo ha sottolineato che il’ rischio che l’intelligenza artificiale possa annientare l’umanità è “molto inferiore” al 10%",
+      "summary_en": "Intervenendo al programma ’60 Minutes’ della Cbs News il Ceo ha sottolineato che il’ rischio che l’intelligenza artificiale possa annientare l’umanità è “molto inferiore” al 10%",
+      "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/15/Immagini/Ritagli/2026-12-10T140049Z_1688008801_RC23TNAQ6FNJ_RTRMADP_5_NEW-YORK-TIME-PERSON-OF-THE-YEAR-U03743784742sab-1440x752@IlSole24Ore-Web.JPG",
+      "source": "Il Sole 24 Ore Tech",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-14T07:35:00+01:00",
+      "date": "2026-12-14",
+      "translated": true
+    },
+    {
+      "id": "9202e5b91d11a713",
+      "title": "Con Gemini Live ora si scrive senza chiudere la conversazione",
+      "title_en": "Con Gemini Live ora si scrive senza chiudere la conversazione",
+      "url": "https://www.hdblog.it/google/articoli/n680072/gemini-live-scrivere-parlare-stessa-conversazione/",
+      "summary": "La nuova interfaccia lascia attivi voce e microfono anche mentre digitate.",
+      "summary_en": "La nuova interfaccia lascia attivi voce e microfono anche mentre digitate.",
+      "image": "https://hd2.tudocdn.net/1391303?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-14T06:35:00+01:00",
+      "date": "2026-12-14",
+      "translated": true
+    }
+  ]
+}
