@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-14T09:02:06.451202+01:00",
-  "count": 8,
+  "updated_at": "2026-12-15T03:09:43.210186+01:00",
+  "count": 10,
   "articles": [
     {
       "id": "7d9bd49f7a3238b9",
@@ -79,6 +79,21 @@
       "translated": true
     },
     {
+      "id": "d6b51986fa2d06b2",
+      "title": "C'è altro sullo slop AI Viking che circola su Internet",
+      "title_en": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+      "summary": "Questi video riecheggiano immagini di ispirazione vichinga che aleggiano attorno ai movimenti politici di estrema destra.",
+      "summary_en": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-13T17:00:00+01:00",
+      "date": "2026-12-13",
+      "translated": true
+    },
+    {
       "id": "2cc31cfc78850576",
       "title": "I ricercatori hanno scoperto che videogiochi come Tetris possono ostacolare gli attacchi informatici dell’intelligenza artificiale",
       "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
@@ -90,6 +105,21 @@
       "category": "Media & Tech",
       "lang": "en",
       "published_at": "2026-12-13T16:00:00+01:00",
+      "date": "2026-12-13",
+      "translated": true
+    },
+    {
+      "id": "eb467ee069141ee3",
+      "title": "Ottimizzazione del flusso alle differenze finite: post-addestramento RL per generatori di immagini basati sul flusso",
+      "title_en": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+      "summary": "Epoca 0 Epoca 50 Risultati prima e dopo la nostra preferenza umana RL post-allenamento. In entrambe le immagini non viene utilizzato alcun CFG. Abbiamo deciso di trovare un metodo post-addestramento RL semplice e radicato per i generatori di immagini di diffusione. Ne abbiamo realizzati alcuni...",
+      "summary_en": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few...",
+      "image": "https://bair.berkeley.edu/static/blog/fdfo/cat_before.png",
+      "source": "BAIR Berkeley",
+      "category": "Ricerca",
+      "lang": "en",
+      "published_at": "2026-12-13T10:00:00+01:00",
       "date": "2026-12-13",
       "translated": true
     },
