@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T03:28:17.581518+01:00",
+  "count": 2,
+  "articles": [
+    {
+      "id": "210921403214c304",
+      "title": "Allstate ammette infine che la massiccia interruzione della tecnologia è stata causata da attacchi informatici guidati dall’intelligenza artificiale",
+      "title_en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "summary": "Il colosso assicurativo afferma che sta ancora indagando sulla portata e sull'impatto dell'incidente, ma insiste sul fatto che non si aspetta un impatto finanziario materiale.",
+      "summary_en": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-16T00:48:41+01:00",
+      "date": "2026-12-16",
+      "translated": true
+    },
+    {
+      "id": "806193fe1593be87",
+      "title": "Goodfire, uno dei revisori della sicurezza di OpenAI, raccoglie 200 milioni di dollari con una valutazione di 2,1 miliardi di dollari",
+      "title_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "summary": "Goodfire, lanciato nel 2024, è stato uno dei pochi appena assunti da OpenAI per aiutarla a comprendere meglio (e controllare) i potenti modelli che crea.",
+      "summary_en": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-16T00:35:00+01:00",
+      "date": "2026-12-16",
+      "translated": true
+    }
+  ]
+}
