@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-16T03:28:17.581518+01:00",
+  "updated_at": "2026-12-16T07:04:44.759025+01:00",
   "count": 90,
   "articles": [
+    {
+      "id": "559b11a7864c0881",
+      "title": "Meta porta i Muse in India dopo aver costretto Instinct a disattivare WhatsApp",
+      "title_en": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "summary": "L'app Muse sarà disponibile solo su iOS in India al momento del lancio",
+      "summary_en": "Muse app will be available only on iOS in India at launch",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-16T04:42:00+01:00",
+      "date": "2026-12-16",
+      "translated": true
+    },
     {
       "id": "210921403214c304",
       "title": "Allstate ammette infine che la massiccia interruzione della tecnologia è stata causata da attacchi informatici guidati dall’intelligenza artificiale",
@@ -1334,21 +1349,6 @@
       "category": "Media & Tech",
       "lang": "en",
       "published_at": "2026-12-14T20:00:00+01:00",
-      "date": "2026-12-14",
-      "translated": true
-    },
-    {
-      "id": "b51abb30b89b27d7",
-      "title": "L’aggiornamento iOS 27.3 di Apple espande l’intelligenza artificiale di Siri",
-      "title_en": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "summary": "Apple ha appena rilasciato iOS 27.3, introducendo funzionalità estese per Siri AI insieme a ulteriori aggiornamenti alle app Safari, Salute e Apple TV su iPhone. È un altro grande aggiornamento software da quando Apple ha lanciato il tanto atteso...",
-      "summary_en": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited...",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge AI",
-      "category": "Media & Tech",
-      "lang": "en",
-      "published_at": "2026-12-14T19:32:19+01:00",
       "date": "2026-12-14",
       "translated": true
     }
