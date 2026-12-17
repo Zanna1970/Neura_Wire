@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-17T14:27:00.995900+01:00",
+  "updated_at": "2026-12-17T19:00:20.270823+01:00",
   "count": 61,
   "articles": [
     {
@@ -863,7 +863,7 @@
       "title": "Progettare modelli di deep learning che richiedono meno memoria e potenza quando distribuiti",
       "title_en": "Designing deep-learning models that require less memory and power when deployed",
       "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-      "summary": "Con una nuova tecnica, gli ingegneri potrebbero ridurre la quantità di tempo, denaro ed elettricità necessari per la formazione sull’intelligenza artificiale, sviluppando al contempo modelli più adatti ai compiti previsti.",
+      "summary": "Con una nuova tecnica, gli ingegneri potrebbero ridurre la quantità di tempo, denaro ed elettricità necessari per la formazione sull’intelligenza artificiale, sviluppando allo stesso tempo modelli più adatti ai compiti previsti.",
       "summary_en": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-TheseusNetwork-01-press.jpg?itok=nN4Q4a_9",
       "source": "MIT News AI",
