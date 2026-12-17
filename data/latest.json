@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-16T22:20:11.831600+01:00",
+  "updated_at": "2026-12-17T01:18:37.749479+01:00",
   "count": 90,
   "articles": [
+    {
+      "id": "3c21eefd68205009",
+      "title": "Google lancia Titanium, il suo primo modello cyber di frontiera dedicato",
+      "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary": "Il primo modello informatico di frontiera dedicato di Google vanta poteri significativi ed è stato utilizzato per aiutare i ricercatori a scoprire le vulnerabilità zero-day nei sistemi critici, afferma l'azienda.",
+      "summary_en": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-16T23:01:11+01:00",
+      "date": "2026-12-16",
+      "translated": true
+    },
     {
       "id": "fbae1bb278ce51c4",
       "title": "Le AG statali affermano di non aver bisogno di nuove leggi per frenare l’IA di frontiera",
@@ -1334,21 +1349,6 @@
       "category": "Media & Tech",
       "lang": "en",
       "published_at": "2026-12-15T17:30:00+01:00",
-      "date": "2026-12-15",
-      "translated": true
-    },
-    {
-      "id": "5e6d174d658df526",
-      "title": "Sovranità AI e Manovra 2027: lo scontro sugli acquisti pubblici",
-      "title_en": "Sovranità AI e Manovra 2027: lo scontro sugli acquisti pubblici",
-      "url": "https://www.agendadigitale.eu/procurement/sovranita-ai-e-manovra-2027-lo-scontro-sugli-acquisti-pubblici/",
-      "summary": "Un emendamento della maggioranza in Manovra esclude fornitori extra UE per gli acquisti pubblici di servizi connessi all'AI, in certi ambiti critici. Protesta l'industria tech nazionale e americana e le opposizioni presentano...",
-      "summary_en": "Un emendamento della maggioranza in Manovra esclude fornitori extra UE per gli acquisti pubblici di servizi connessi all'AI, in certi ambiti critici. Protesta l'industria tech nazionale e americana e le opposizioni presentano...",
-      "image": "",
-      "source": "Agenda Digitale",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-12-15T17:25:03+01:00",
       "date": "2026-12-15",
       "translated": true
     }

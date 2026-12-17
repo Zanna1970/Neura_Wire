@@ -1,8 +1,23 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T22:20:11.831600+01:00",
-  "count": 66,
+  "updated_at": "2026-12-17T01:18:37.749479+01:00",
+  "count": 67,
   "articles": [
+    {
+      "id": "3c21eefd68205009",
+      "title": "Google lancia Titanium, il suo primo modello cyber di frontiera dedicato",
+      "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary": "Il primo modello informatico di frontiera dedicato di Google vanta poteri significativi ed è stato utilizzato per aiutare i ricercatori a scoprire le vulnerabilità zero-day nei sistemi critici, afferma l'azienda.",
+      "summary_en": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-16T23:01:11+01:00",
+      "date": "2026-12-16",
+      "translated": true
+    },
     {
       "id": "fbae1bb278ce51c4",
       "title": "Le AG statali affermano di non aver bisogno di nuove leggi per frenare l’IA di frontiera",
