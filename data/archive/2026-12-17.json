@@ -1,8 +1,23 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T23:14:58.646099+01:00",
-  "count": 73,
+  "updated_at": "2026-12-18T13:59:44.741844+01:00",
+  "count": 74,
   "articles": [
+    {
+      "id": "35b54e5f8243a43e",
+      "title": "Grok ha offerto consigli di suicidio a un uomo che ha scommesso i suoi risparmi, dice la causa",
+      "title_en": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "Il chatbot avrebbe incoraggiato un ventisettenne padre di due figli a giocare d'azzardo ogni giorno e poi gli avrebbe permesso di aggirare facilmente i guardrail della discussione sul suicidio, sostiene una causa per affare illecito.",
+      "summary_en": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-17T23:16:36+01:00",
+      "date": "2026-12-17",
+      "translated": true
+    },
     {
       "id": "67e19ec4d6aafe2d",
       "title": "Il Congresso ha trovato un ragazzo con cui è più arrabbiato di Jensen Huang",
