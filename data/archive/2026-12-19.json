@@ -1,8 +1,38 @@
 {
   "date": "2026-12-19",
-  "updated_at": "2026-12-19T18:14:46.897128+01:00",
-  "count": 14,
+  "updated_at": "2026-12-19T22:28:25.285266+01:00",
+  "count": 16,
   "articles": [
+    {
+      "id": "eea2e5520836a5ec",
+      "title": "Un informatore della FAA afferma che l’introduzione dell’intelligenza artificiale sta lasciando i controllori del traffico aereo “confusi e frustrati”",
+      "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "Un controllore del traffico aereo della Federal Aviation Administration ha affermato che la “frettolosa integrazione” di uno strumento di intelligenza artificiale chiamato sistema SMART ha lasciato i suoi colleghi “confusi e frustrati”.",
+      "summary_en": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-19T21:43:28+01:00",
+      "date": "2026-12-19",
+      "translated": true
+    },
+    {
+      "id": "dee0a60b25195ed2",
+      "title": "Anthropic sta limitando la ricerca sull’intelligenza artificiale per motivi di sicurezza o per “mettere in ginocchio” i suoi concorrenti?",
+      "title_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic ha detto: \"Ci aspettiamo che questo approccio sia impopolare\".",
+      "summary_en": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-19T21:05:57+01:00",
+      "date": "2026-12-19",
+      "translated": true
+    },
     {
       "id": "a077186f78fc98de",
       "title": "L’anno in cui l’intelligenza artificiale è migliorata e il contraccolpo è peggiorato",
