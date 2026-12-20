@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T13:37:03.672065+01:00",
+  "count": 4,
+  "articles": [
+    {
+      "id": "e3ac7f7034559bf6",
+      "title": "I gadget del 2026 hanno imparato a pensare. Ora devono rendersi utili",
+      "title_en": "I gadget del 2026 hanno imparato a pensare. Ora devono rendersi utili",
+      "url": "https://www.ilsole24ore.com/art/i-gadget-2026-hanno-imparato-pensare-ora-devono-rendersi-utili-AJQQJwgC",
+      "summary": "Dallo spazzolino che vede tra i denti agli occhiali che si comandano con un gesto, dieci novità raccontano l’anno in cui l’AI è entrata negli oggetti di tutti i giorni. Funziona meglio quando ha un compito preciso. Per il resto, a volte...",
+      "summary_en": "Dallo spazzolino che vede tra i denti agli occhiali che si comandano con un gesto, dieci novità raccontano l’anno in cui l’AI è entrata negli oggetti di tutti i giorni. Funziona meglio quando ha un compito preciso. Per il resto, a volte...",
+      "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/10/Immagini/Ritagli/Foto%20di%20gruppo%20dei%20gadget%20futuristici%20(1)-U18118271523fpI-1440x752@IlSole24Ore-Web.png",
+      "source": "Il Sole 24 Ore Tech",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-20T13:20:47+01:00",
+      "date": "2026-12-20",
+      "translated": true
+    },
+    {
+      "id": "8eb530568dbecf8e",
+      "title": "OpenAI afferma di aver risolto un altro prestigioso problema del Premio Millennio in matematica",
+      "title_en": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI afferma di aver risolto uno dei problemi aperti più diabolici della matematica, superando una sfida che per decenni è sfuggita ad alcuni dei migliori matematici del mondo. Se verificato, si aggiungerebbe a una serie crescente di AI rivoluzionarie...",
+      "summary_en": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-20T12:59:15+01:00",
+      "date": "2026-12-20",
+      "translated": true
+    },
+    {
+      "id": "93437d240adec337",
+      "title": "Intercom è un assistente AI che stampa post-it",
+      "title_en": "Intercom è un assistente AI che stampa post-it",
+      "url": "https://www.hdblog.it/hardware/articoli/n680775/intercom-assistente-ai-stampa-post-it/",
+      "summary": "E liste della spesa",
+      "summary_en": "E liste della spesa",
+      "image": "https://hd2.tudocdn.net/1393006?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-20T11:25:00+01:00",
+      "date": "2026-12-20",
+      "translated": true
+    },
+    {
+      "id": "f0eede23a2056e1d",
+      "title": "Truffe con l’AI: quattro cose da fare subito per difendersi",
+      "title_en": "Truffe con l’AI: quattro cose da fare subito per difendersi",
+      "url": "https://www.punto-informatico.it/truffe-ai-4-cose-fare-subito-difendersi/",
+      "summary": "A causa dell'AI, le interruzioni improvvise dei servizi e le frodi mirate diventeranno sempre più frequenti. Ma difendersi è possibile. The post Truffe con l’AI: quattro cose da fare subito per difendersi appeared first on Punto...",
+      "summary_en": "A causa dell'AI, le interruzioni improvvise dei servizi e le frodi mirate diventeranno sempre più frequenti. Ma difendersi è possibile. The post Truffe con l’AI: quattro cose da fare subito per difendersi appeared first on Punto...",
+      "image": "https://www.punto-informatico.it/app/uploads/2026/12/attacchi-informatici-cosa-fare.jpg",
+      "source": "Punto Informatico",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-20T09:30:55+01:00",
+      "date": "2026-12-20",
+      "translated": true
+    }
+  ]
+}
