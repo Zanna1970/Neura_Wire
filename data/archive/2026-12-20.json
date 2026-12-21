@@ -1,8 +1,23 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T22:45:11.964587+01:00",
-  "count": 9,
+  "updated_at": "2026-12-21T16:46:07.600454+01:00",
+  "count": 10,
   "articles": [
+    {
+      "id": "3c8ab643b440952f",
+      "title": "Il regista di \"Dune\" afferma che \"non c'è intelligenza artificiale nel film\"",
+      "title_en": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "\"Se sostituisce la creatività umana, allora c'è un problema.\"",
+      "summary_en": "\"If it replaces human creativity, then there's a problem.\"",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-20T22:48:42+01:00",
+      "date": "2026-12-20",
+      "translated": true
+    },
     {
       "id": "4792c1bb8f4a321a",
       "title": "Il Senato degli Stati Uniti approva nuovi controlli sulle esportazioni di chip",
