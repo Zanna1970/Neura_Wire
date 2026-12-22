@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-22T20:34:23.166762+01:00",
+  "updated_at": "2026-12-23T00:18:17.051877+01:00",
   "count": 81,
   "articles": [
     {
@@ -155,7 +155,7 @@
     },
     {
       "id": "6b2e7b3a5c370fec",
-      "title": "Lyria 4: trasformare la generazione musicale in coproduzione",
+      "title": "Lyria 4: Evolving music generation into co-production",
       "title_en": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "summary": "",
@@ -166,7 +166,7 @@
       "lang": "en",
       "published_at": "2026-12-15T19:01:30+01:00",
       "date": "2026-12-15",
-      "translated": true
+      "translated": false
     },
     {
       "id": "470c3da240f30e89",
@@ -230,10 +230,10 @@
     },
     {
       "id": "472a13cd5b8ace52",
-      "title": "Un agente creativo più utile in Google Flow",
+      "title": "A more helpful creative agent in Google Flow",
       "title_en": "A more helpful creative agent in Google Flow",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "summary": "un video che mostra il filmato di lancio del flusso",
+      "summary": "a video showing the flow launch film",
       "summary_en": "a video showing the flow launch film",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -241,11 +241,11 @@
       "lang": "en",
       "published_at": "2026-12-15T19:00:00+01:00",
       "date": "2026-12-15",
-      "translated": true
+      "translated": false
     },
     {
       "id": "eae2e5f8a61966bb",
-      "title": "In che modo Gemini 4 aiuta gli scienziati ad accelerare la loro ricerca",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
       "title_en": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "summary": "",
@@ -256,7 +256,7 @@
       "lang": "en",
       "published_at": "2026-12-15T18:53:30+01:00",
       "date": "2026-12-15",
-      "translated": true
+      "translated": false
     },
     {
       "id": "3b89182fe15a72ab",
@@ -275,10 +275,10 @@
     },
     {
       "id": "d479c9a88cf52121",
-      "title": "In che modo Gemini 4 aiuta gli scienziati ad accelerare la loro ricerca",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
       "title_en": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "summary": "Arte digitale 3D astratta caratterizzata da una composizione complessa di nastri di vetro smerigliato traslucido, strutture reticolari geometriche molecolari blu, sottili aste dorate e sfere lisce disposte su un piedistallo di pietra su uno sfondo blu sfumato.",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
       "summary_en": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -286,7 +286,7 @@
       "lang": "en",
       "published_at": "2026-12-15T18:30:00+01:00",
       "date": "2026-12-15",
-      "translated": true
+      "translated": false
     },
     {
       "id": "27a79a1db969ebb4",
@@ -425,7 +425,7 @@
     },
     {
       "id": "b0322f4778df8572",
-      "title": "Ash guida un vero braccio robotico di un Jetson da 8 GB, con abilità apprese nella simulazione",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "summary": "",
@@ -436,7 +436,7 @@
       "lang": "en",
       "published_at": "2026-12-15T16:47:52+01:00",
       "date": "2026-12-15",
-      "translated": true
+      "translated": false
     },
     {
       "id": "7b6159e64093436a",
@@ -500,10 +500,10 @@
     },
     {
       "id": "3681d10be0013ba1",
-      "title": "Come gli scienziati usano realmente l'intelligenza artificiale, secondo nuovi dati",
+      "title": "How scientists really use AI, according to new data",
       "title_en": "How scientists really use AI, according to new data",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "summary": "Grafica blu scuro con una rete luminosa di punti collegati e il testo \"Google AI & Economy. AI in Science: Early insights\".",
+      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
       "summary_en": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -511,7 +511,7 @@
       "lang": "en",
       "published_at": "2026-12-15T16:00:00+01:00",
       "date": "2026-12-15",
-      "translated": true
+      "translated": false
     },
     {
       "id": "3c5ebf10c5a22313",
@@ -560,10 +560,10 @@
     },
     {
       "id": "c5aed2515ead2fc7",
-      "title": "3 cose che abbiamo imparato da 60 milioni di interazioni IA",
+      "title": "3 things we learned from 60 million AI interactions",
       "title_en": "3 things we learned from 60 million AI interactions",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "summary": "Testo \"AI & Economy ATLAS v2.0 2026\" sopra una forma di globo wireframe. In alto a destra c'è il Google G",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
       "summary_en": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -571,7 +571,7 @@
       "lang": "en",
       "published_at": "2026-12-15T15:00:00+01:00",
       "date": "2026-12-15",
-      "translated": true
+      "translated": false
     },
     {
       "id": "8e3524aa5ac597c7",
@@ -875,7 +875,7 @@
     },
     {
       "id": "5efddc4eda891ef0",
-      "title": "Decisione Gemini 2: un modello decisionale di frontiera",
+      "title": "Gemini Decision 2: A frontier decision model",
       "title_en": "Gemini Decision 2: A frontier decision model",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "summary": "",
@@ -886,7 +886,7 @@
       "lang": "en",
       "published_at": "2026-12-15T10:55:26+01:00",
       "date": "2026-12-15",
-      "translated": true
+      "translated": false
     },
     {
       "id": "ba427c5450e32e59",
