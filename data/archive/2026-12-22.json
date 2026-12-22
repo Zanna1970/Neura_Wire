@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T01:47:56.933881+01:00",
+  "count": 1,
+  "articles": [
+    {
+      "id": "aa140ca0ac26bc4a",
+      "title": "Lo scandalo Nvidia spinge il Congresso a reprimere le esportazioni di chip",
+      "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "summary": "Il Congresso ha inviato tre progetti di legge sul controllo delle esportazioni di chip alla scrivania del presidente Donald Trump sulla scia del massiccio scandalo sulla sicurezza di Nvidia che ha unito i legislatori nelle ultime settimane dell'anno. Lunedì la Camera ha votato 331-0 per inviare un...",
+      "summary_en": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-22T00:05:26+01:00",
+      "date": "2026-12-22",
+      "translated": true
+    }
+  ]
+}
