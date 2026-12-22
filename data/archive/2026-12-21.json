@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-22T01:47:56.933881+01:00",
-  "count": 58,
+  "updated_at": "2026-12-22T15:20:14.160861+01:00",
+  "count": 59,
   "articles": [
     {
       "id": "d6a857fefe9d04c7",
@@ -865,6 +865,21 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Scopri GPT-6.2 Cyber, il nuovo modello di sicurezza informatica di OpenAI per la ricerca sulle vulnerabilità e il reverse engineering binario, con accesso anticipato tramite Daybreak Red.",
       "summary_en": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "image": "",
+      "source": "OpenAI News",
+      "category": "Laboratori",
+      "lang": "en",
+      "published_at": "2026-12-21T01:00:00+01:00",
+      "date": "2026-12-21",
+      "translated": true
+    },
+    {
+      "id": "8d12fe1fc95325c9",
+      "title": "Hebbia ottiene la risposta giusta nel 40% di passaggi in meno con GPT-6.3",
+      "title_en": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "Con GPT-6.3 Astra, Hebbia aiuta i team che si occupano di affari a dedicare meno tempo a mettere insieme i numeri e più tempo a valutare cosa significano.",
+      "summary_en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "image": "",
       "source": "OpenAI News",
       "category": "Laboratori",
