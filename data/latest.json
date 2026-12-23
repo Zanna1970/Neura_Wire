@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-23T20:14:52.613791+01:00",
+  "updated_at": "2026-12-24T00:12:59.948259+01:00",
   "count": 90,
   "articles": [
+    {
+      "id": "e9de73f7f78de208",
+      "title": "Sam Altman propone una nuova agenzia federale, afferma che la sicurezza dell’intelligenza artificiale “richiede l’attenzione del governo federale”",
+      "title_en": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"I modelli ora sono più intelligenti delle persone in alcuni aspetti importanti\", ha scritto Altman in un post su X.",
+      "summary_en": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-23T23:19:38+01:00",
+      "date": "2026-12-23",
+      "translated": true
+    },
     {
       "id": "0b064ee74d93b6c6",
       "title": "All'interno di Anthropic, gli agenti dell'intelligenza artificiale gestiscono lo spettacolo e gli umani cercano di recuperare il ritardo",
@@ -1334,21 +1349,6 @@
       "category": "Italia",
       "lang": "it",
       "published_at": "2026-12-22T10:43:03+01:00",
-      "date": "2026-12-22",
-      "translated": true
-    },
-    {
-      "id": "d5b88a9abfc08b73",
-      "title": "Abbonamenti AI, l’Antitrust apre un fronte sui limiti dei chatbot",
-      "title_en": "Abbonamenti AI, l’Antitrust apre un fronte sui limiti dei chatbot",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/abbonamenti-ai-lantitrust-apre-un-fronte-sui-limiti-dei-chatbot/",
-      "summary": "L'Antitrust indaga su Google per la presunta scarsa trasparenza dei limiti di Gemini e per le modifiche unilaterali del servizio. Anche ChatGPT e Claude misurano il consumo in modo variabile: gli abbonamenti AI sollevano un problema di...",
-      "summary_en": "L'Antitrust indaga su Google per la presunta scarsa trasparenza dei limiti di Gemini e per le modifiche unilaterali del servizio. Anche ChatGPT e Claude misurano il consumo in modo variabile: gli abbonamenti AI sollevano un problema di...",
-      "image": "",
-      "source": "AI4Business",
-      "category": "Italia",
-      "lang": "it",
-      "published_at": "2026-12-22T10:11:17+01:00",
       "date": "2026-12-22",
       "translated": true
     }
