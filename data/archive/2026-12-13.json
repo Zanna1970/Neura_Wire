@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-23T00:18:17.051877+01:00",
+  "updated_at": "2026-12-23T15:00:29.576936+01:00",
   "count": 10,
   "articles": [
     {
@@ -110,10 +110,10 @@
     },
     {
       "id": "eb467ee069141ee3",
-      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "title": "Ottimizzazione del flusso alle differenze finite: post-addestramento RL per generatori di immagini basati sul flusso",
       "title_en": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-      "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few...",
+      "summary": "Epoca 0 Epoca 50 Risultati prima e dopo la nostra preferenza umana RL post-allenamento. In entrambe le immagini non viene utilizzato alcun CFG. Abbiamo deciso di trovare un metodo post-addestramento RL semplice e radicato per i generatori di immagini di diffusione. Ne abbiamo realizzati alcuni...",
       "summary_en": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few...",
       "image": "https://bair.berkeley.edu/static/blog/fdfo/cat_before.png",
       "source": "BAIR Berkeley",
@@ -121,7 +121,7 @@
       "lang": "en",
       "published_at": "2026-12-13T10:00:00+01:00",
       "date": "2026-12-13",
-      "translated": false
+      "translated": true
     },
     {
       "id": "d389ba74e0751d6a",

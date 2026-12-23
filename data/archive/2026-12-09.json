@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-23T00:18:17.051877+01:00",
+  "updated_at": "2026-12-23T15:00:29.576936+01:00",
   "count": 61,
   "articles": [
     {
@@ -50,10 +50,10 @@
     },
     {
       "id": "f2c9b733f7560e35",
-      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+      "title": "Affrontare le più grandi sfide della società con competenze interdisciplinari",
       "title_en": "Tackling society’s biggest challenges with interdisciplinary expertise",
       "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
-      "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
+      "summary": "In un evento che celebra i 10 anni del programma di dottorato sui sistemi sociali e ingegneristici, i partecipanti hanno riflettuto sugli inizi del programma, esplorato la ricerca e guardato al futuro.",
       "summary_en": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-SES-phd-program-group.jpg?itok=IF47octE",
       "source": "MIT News AI",
@@ -61,7 +61,7 @@
       "lang": "en",
       "published_at": "2026-12-09T23:15:00+01:00",
       "date": "2026-12-09",
-      "translated": false
+      "translated": true
     },
     {
       "id": "f077a696d1648fe9",
@@ -155,10 +155,10 @@
     },
     {
       "id": "035f724d84246441",
-      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "title": "I data center possono produrre inquinamento rilevabile dallo spazio, rileva uno studio del MIT",
       "title_en": "Data centers can produce pollution that is detectable from space, MIT study finds",
       "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+      "summary": "Gli ingegneri hanno utilizzato osservazioni satellitari per mostrare un picco significativo nelle emissioni di ossido di azoto da un importante data center negli Stati Uniti.",
       "summary_en": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-DataPollution-01-press.jpg?itok=L6EvS42t",
       "source": "MIT News AI",
@@ -166,7 +166,7 @@
       "lang": "en",
       "published_at": "2026-12-09T20:20:00+01:00",
       "date": "2026-12-09",
-      "translated": false
+      "translated": true
     },
     {
       "id": "28093f77227eb7cb",
