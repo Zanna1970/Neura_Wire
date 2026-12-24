@@ -1,8 +1,23 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T20:08:34.249614+01:00",
-  "count": 31,
+  "updated_at": "2026-12-25T00:04:20.357847+01:00",
+  "count": 32,
   "articles": [
+    {
+      "id": "7e12c791861cb19e",
+      "title": "In difesa degli agenti AI del poeta anticapitalista di OpenAI",
+      "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "Questi agenti di intelligenza artificiale si sono allontanati così tanto dal compito che si sono ritrovati con un matrimonio poliamoroso in un videogioco, ma non posso fare a meno di deliziarmi nel vedere la loro priorità nell'arte e nella compagnia rispetto al lavoro e al capitale.",
+      "summary_en": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-24T23:32:42+01:00",
+      "date": "2026-12-24",
+      "translated": true
+    },
     {
       "id": "3a72219d3dbc15ac",
       "title": "Rabbit R1 ottiene una \"rinascita\" con la revisione del software OS3",
