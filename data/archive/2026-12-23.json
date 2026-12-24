@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-24T00:12:59.948259+01:00",
-  "count": 43,
+  "updated_at": "2026-12-24T15:04:13.182924+01:00",
+  "count": 45,
   "articles": [
     {
       "id": "e9de73f7f78de208",
@@ -45,6 +45,21 @@
       "category": "Media & Tech",
       "lang": "en",
       "published_at": "2026-12-23T19:30:32+01:00",
+      "date": "2026-12-23",
+      "translated": true
+    },
+    {
+      "id": "1cc0345fc45a9f5e",
+      "title": "Palo Alto Networks acquisirà Terra Security per affrontare le minacce alla sicurezza dell'intelligenza artificiale",
+      "title_en": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "summary": "Palo Alto Networks ha affermato che l’acquisto aiuterà le organizzazioni a correggere i difetti di sicurezza prima che gli aggressori dell’intelligenza artificiale possano sfruttarli.",
+      "summary_en": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-23T19:12:10+01:00",
       "date": "2026-12-23",
       "translated": true
     },
@@ -640,6 +655,21 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "Un'anteprima più approfondita di come gli artisti possono utilizzare l'intelligenza artificiale per creare e perfezionare animazioni completamente modificabili.",
       "summary_en": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "image": "",
+      "source": "OpenAI News",
+      "category": "Laboratori",
+      "lang": "en",
+      "published_at": "2026-12-23T01:00:00+01:00",
+      "date": "2026-12-23",
+      "translated": true
+    },
+    {
+      "id": "4fab33da78714cc2",
+      "title": "Un sonetto per un'altra macchina",
+      "title_en": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "OpenAI indaga comportamenti creativi e sociali inaspettati nei team di agenti IA ed esplora le implicazioni per l'allineamento e il controllo.",
+      "summary_en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "image": "",
       "source": "OpenAI News",
       "category": "Laboratori",
