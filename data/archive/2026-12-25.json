@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T15:01:18.345876+01:00",
+  "count": 3,
+  "articles": [
+    {
+      "id": "ffe6db58d84e6bd3",
+      "title": "Jensen Huang e il lato oscuro del mito fondatore",
+      "title_en": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "Rimettere Jensen Huang a capo di Nvidia è stata un'idea talmente pessima che mi ha divertito il fatto che qualcuno lo sostenesse, e sono rimasto sorpreso dal fatto che il consiglio lo abbia fatto davvero. Ma lo stesso Huang lo voleva: il suo post sull'essere disposti...",
+      "summary_en": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-25T13:00:00+01:00",
+      "date": "2026-12-25",
+      "translated": true
+    },
+    {
+      "id": "a57293f62714a4e8",
+      "title": "Siri AI, limiti giornalieri anche per sveglie e promemoria",
+      "title_en": "Siri AI, limiti giornalieri anche per sveglie e promemoria",
+      "url": "https://www.hdblog.it/apple/articoli/n681247/siri-ai-limiti-sveglie-promemoria/",
+      "summary": "Diversi utenti segnalano blocchi anche per le richieste più semplici.",
+      "summary_en": "Diversi utenti segnalano blocchi anche per le richieste più semplici.",
+      "image": "https://hd2.tudocdn.net/1348821?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-25T09:55:00+01:00",
+      "date": "2026-12-25",
+      "translated": true
+    },
+    {
+      "id": "1c0158f6bda0a918",
+      "title": "ChatGPT e Codex ora generano musica, effetti sonori e voci",
+      "title_en": "ChatGPT e Codex ora generano musica, effetti sonori e voci",
+      "url": "https://www.hdblog.it/tecnologia/articoli/n681243/chatgpt-codex-sound-generazione-audio-musica/",
+      "summary": "OpenAI introduce la generazione audio da testo nei piani a pagamento.",
+      "summary_en": "OpenAI introduce la generazione audio da testo nei piani a pagamento.",
+      "image": "https://hd2.tudocdn.net/1358665?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-25T08:25:00+01:00",
+      "date": "2026-12-25",
+      "translated": true
+    }
+  ]
+}
