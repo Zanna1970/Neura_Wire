@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-25T15:01:18.345876+01:00",
+  "updated_at": "2026-12-25T19:55:56.153614+01:00",
   "count": 47,
   "articles": [
     {
@@ -170,10 +170,10 @@
     },
     {
       "id": "aaecc70a8be937eb",
-      "title": "Dan Huttenlocher lascerà la carica di preside dello Schwarzman College of Computing del MIT",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
       "title_en": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
       "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-      "summary": "In qualità di preside inaugurale del college, Huttenlocher ha portato avanti programmi di ricerca e formazione all'avanguardia nel campo dell'informatica e dell'intelligenza artificiale, raggiungendo ampiamente tutto l'Istituto.",
+      "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
       "summary_en": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Huttenlocher-01-press.jpg?itok=7KcKWk_5",
       "source": "MIT News AI",
@@ -181,7 +181,7 @@
       "lang": "en",
       "published_at": "2026-12-14T19:00:00+01:00",
       "date": "2026-12-14",
-      "translated": true
+      "translated": false
     },
     {
       "id": "13d600240cc33308",
@@ -560,10 +560,10 @@
     },
     {
       "id": "bb9242e96a16ca91",
-      "title": "BAIR al CDC 2026",
+      "title": "BAIR at CDC 2026",
       "title_en": "BAIR at CDC 2026",
       "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
-      "summary": "La 65a conferenza IEEE sulla decisione e controllo (CDC) si svolgerà dal 15 al 18 dicembre 2026 presso l'Hilton Hawaiian Village di Honolulu, Hawaii, preceduta da workshop il 14 dicembre. I ricercatori di Berkeley presenteranno 30 articoli su argomenti...",
+      "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics...",
       "summary_en": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics...",
       "image": "https://bair.berkeley.edu/static/blog/bair-at-cdc-2026/cover-full.png",
       "source": "BAIR Berkeley",
@@ -571,14 +571,14 @@
       "lang": "en",
       "published_at": "2026-12-14T10:00:00+01:00",
       "date": "2026-12-14",
-      "translated": true
+      "translated": false
     },
     {
       "id": "fc644635ec00bf99",
-      "title": "Leggi di scala per i neuroni di Rosetta: universalità, sovrapposizione e specializzazione",
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
       "title_en": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
       "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
-      "summary": "Figura 1. Una legge di ridimensionamento a livello di neurone. Studiamo come le popolazioni di neuroni si ridimensionano utilizzando Rosetta Neurons (Dravid*, Gandelsman* et al., 2023): neuroni MLP “universali” che ricorrono in diversi modelli. Identifichiamo questi neuroni separatamente...",
+      "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately...",
       "summary_en": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately...",
       "image": "",
       "source": "BAIR Berkeley",
@@ -586,7 +586,7 @@
       "lang": "en",
       "published_at": "2026-12-14T09:00:00+01:00",
       "date": "2026-12-14",
-      "translated": true
+      "translated": false
     },
     {
       "id": "b82c6a72f0035bae",

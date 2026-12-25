@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-25T15:01:18.345876+01:00",
+  "updated_at": "2026-12-25T19:55:56.153614+01:00",
   "count": 63,
   "articles": [
     {
@@ -305,10 +305,10 @@
     },
     {
       "id": "74bd76d907156f1c",
-      "title": "Concerto Biosciences sta sfruttando il potere delle comunità microbiche",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
       "title_en": "Concerto Biosciences is tapping into the power of microbial communities",
       "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-      "summary": "Il chip grande quanto un telefono della startup fondata dagli ex studenti ha analizzato 75 milioni di combinazioni distinte di microbi per aiutare a sviluppare trattamenti e altri prodotti.",
+      "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
       "summary_en": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu",
       "source": "MIT News AI",
@@ -316,14 +316,14 @@
       "lang": "en",
       "published_at": "2026-12-18T17:00:00+01:00",
       "date": "2026-12-18",
-      "translated": true
+      "translated": false
     },
     {
       "id": "5deaeedc4f145dbf",
-      "title": "Il 2026 di Google in rassegna: scoperte rivoluzionarie nella ricerca per l’era degli agenti",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "summary": "Collage di immagini di ricerca del 2026, tra cui un robot in cucina, un colibrì e piastrelle per Gemini Neon e Gemma 4.",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
       "summary_en": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -331,7 +331,7 @@
       "lang": "en",
       "published_at": "2026-12-18T17:00:00+01:00",
       "date": "2026-12-18",
-      "translated": true
+      "translated": false
     },
     {
       "id": "78d7ef5cca691eeb",
@@ -890,7 +890,7 @@
     },
     {
       "id": "69748ed582278ac1",
-      "title": "I migliori adattatori di cablaggio Qwen4: un unico adattatore LoRA per una codifica agente efficiente a ogni livello di ragionamento",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "summary": "",
@@ -901,7 +901,7 @@
       "lang": "en",
       "published_at": "2026-12-18T01:00:00+01:00",
       "date": "2026-12-18",
-      "translated": true
+      "translated": false
     },
     {
       "id": "5bd559d3620895a8",

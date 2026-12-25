@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-25T15:01:18.345876+01:00",
+  "updated_at": "2026-12-25T19:55:56.153614+01:00",
   "count": 67,
   "articles": [
     {
@@ -65,7 +65,7 @@
     },
     {
       "id": "f2fa605e58ec3ccf",
-      "title": "Spingere la frontiera delle conversazioni naturali con Gemini Live 1 e Gemini Live Duplex 1",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "summary": "",
@@ -76,7 +76,7 @@
       "lang": "en",
       "published_at": "2026-12-16T21:03:38+01:00",
       "date": "2026-12-16",
-      "translated": true
+      "translated": false
     },
     {
       "id": "c0a2bc366fa1e4fb",
@@ -245,7 +245,7 @@
     },
     {
       "id": "ec20092f3711ddfa",
-      "title": "Avanzamento della difesa informatica di frontiera con Gemini Titanium",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
       "title_en": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "summary": "",
@@ -256,14 +256,14 @@
       "lang": "en",
       "published_at": "2026-12-16T17:00:35+01:00",
       "date": "2026-12-16",
-      "translated": true
+      "translated": false
     },
     {
       "id": "ebba7d7b1d91adf3",
-      "title": "Avanzamento della difesa informatica di frontiera con Gemini Titanium",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
       "title_en": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "summary": "Logo Gemini Titanium su sfondo blu metallizzato",
+      "summary": "Gemini Titanium logo on a metallic blue background",
       "summary_en": "Gemini Titanium logo on a metallic blue background",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -271,7 +271,7 @@
       "lang": "en",
       "published_at": "2026-12-16T17:00:00+01:00",
       "date": "2026-12-16",
-      "translated": true
+      "translated": false
     },
     {
       "id": "68af880c9450dec9",
@@ -605,7 +605,7 @@
     },
     {
       "id": "b274f631b75044d1",
-      "title": "Serie di promemoria sul viso che abbraccia",
+      "title": "Hugging Face Memo Series",
       "title_en": "Hugging Face Memo Series",
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "summary": "",
@@ -616,7 +616,7 @@
       "lang": "en",
       "published_at": "2026-12-16T13:20:44+01:00",
       "date": "2026-12-16",
-      "translated": true
+      "translated": false
     },
     {
       "id": "4c0036e1229cb19f",
@@ -965,7 +965,7 @@
     },
     {
       "id": "21f8014500f758da",
-      "title": "tokenizzatori v1.0.0: più veloci. Corretto. Ovunque.",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "title_en": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "summary": "",
@@ -976,7 +976,7 @@
       "lang": "en",
       "published_at": "2026-12-16T01:00:00+01:00",
       "date": "2026-12-16",
-      "translated": true
+      "translated": false
     },
     {
       "id": "210921403214c304",

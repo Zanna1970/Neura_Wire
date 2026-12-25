@@ -1,8 +1,23 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T15:01:18.345876+01:00",
-  "count": 3,
+  "updated_at": "2026-12-25T19:55:56.153614+01:00",
+  "count": 4,
   "articles": [
+    {
+      "id": "bdad4cba6841744d",
+      "title": "Meta sapeva cosa stava facendo con l'uso dell'AI a scapito degli editori",
+      "title_en": "Meta sapeva cosa stava facendo con l'uso dell'AI a scapito degli editori",
+      "url": "https://www.hdblog.it/mercato/articoli/n681282/meta-ai-editori-documenti-segreti/",
+      "summary": "Ne parlano alcuni documenti desecretati",
+      "summary_en": "Ne parlano alcuni documenti desecretati",
+      "image": "https://hd2.tudocdn.net/1262651?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-25T17:30:00+01:00",
+      "date": "2026-12-25",
+      "translated": true
+    },
     {
       "id": "ffe6db58d84e6bd3",
       "title": "Jensen Huang e il lato oscuro del mito fondatore",
