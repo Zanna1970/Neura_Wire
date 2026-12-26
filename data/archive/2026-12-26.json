@@ -1,8 +1,38 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T14:26:23.422806+01:00",
-  "count": 5,
+  "updated_at": "2026-12-26T18:49:00.812367+01:00",
+  "count": 7,
   "articles": [
+    {
+      "id": "e1f59be618c02a5a",
+      "title": "Samsung Galaxy Store, con la One UI 9.5 arriveranno i riepiloghi AI?",
+      "title_en": "Samsung Galaxy Store, con la One UI 9.5 arriveranno i riepiloghi AI?",
+      "url": "https://www.hdblog.it/smartphone/articoli/n681316/samsung-one-ui-9-5-galaxy-store-riepiloghi-ai/",
+      "summary": "Un po' come fa Google dal 2024, a quanto pare.",
+      "summary_en": "Un po' come fa Google dal 2024, a quanto pare.",
+      "image": "https://hd2.tudocdn.net/984268?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-26T17:40:00+01:00",
+      "date": "2026-12-26",
+      "translated": true
+    },
+    {
+      "id": "b05547b8c5c3cda8",
+      "title": "Claude, i progetti ora possono comunicare tra loro",
+      "title_en": "Claude, i progetti ora possono comunicare tra loro",
+      "url": "https://www.hdblog.it/tecnologia/articoli/n681249/claude-progetti-comunicazione-beta/",
+      "summary": "Anthropic sperimenta lo scambio di messaggi tra progetti in Claude.",
+      "summary_en": "Anthropic sperimenta lo scambio di messaggi tra progetti in Claude.",
+      "image": "https://hd2.tudocdn.net/1391077?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-26T14:55:00+01:00",
+      "date": "2026-12-26",
+      "translated": true
+    },
     {
       "id": "aaf90426a56c6f5b",
       "title": "Suono avvolgente e comfort con gli auricolari wireless OPPO Enco Clip2",
