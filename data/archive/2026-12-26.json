@@ -1,8 +1,38 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T18:49:00.812367+01:00",
-  "count": 7,
+  "updated_at": "2026-12-26T23:01:48.129579+01:00",
+  "count": 9,
   "articles": [
+    {
+      "id": "0f9f14b037ed8a61",
+      "title": "Secondo quanto riferito, gli hack crittografici nordcoreani sono alimentati dall'intelligenza artificiale e dall'ingegneria sociale",
+      "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "Poco prima che un attacco informatico da 6,3 miliardi di dollari spingesse Binance a sospendere i prelievi per diversi giorni questo autunno, gli hacker nordcoreani avrebbero compromesso i computer di almeno cinque lavoratori dell'exchange di criptovalute.",
+      "summary_en": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-26T22:30:32+01:00",
+      "date": "2026-12-26",
+      "translated": true
+    },
+    {
+      "id": "4323d7f063e522b2",
+      "title": "Uno studio rileva che i chatbot con intelligenza artificiale abbandonano i consigli medici sicuri quando gli utenti si oppongono",
+      "title_en": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "Secondo un nuovo studio, anche se i chatbot con intelligenza artificiale possono offrire solidi consigli medici quando vengono richiesti per la prima volta, spesso abbandonano tali consigli di fronte alla resistenza degli utenti.",
+      "summary_en": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-26T19:25:12+01:00",
+      "date": "2026-12-26",
+      "translated": true
+    },
     {
       "id": "e1f59be618c02a5a",
       "title": "Samsung Galaxy Store, con la One UI 9.5 arriveranno i riepiloghi AI?",
