@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-26T00:03:00.789147+01:00",
+  "updated_at": "2026-12-26T14:26:23.422806+01:00",
   "count": 10,
   "articles": [
     {
@@ -110,7 +110,7 @@
     },
     {
       "id": "eb467ee069141ee3",
-      "title": "Ottimizzazione del flusso alle differenze finite: post-addestramento RL per generatori di immagini basati sul flusso",
+      "title": "Ottimizzazione del flusso alle differenze finite: post-formazione RL per generatori di immagini basati sul flusso",
       "title_en": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
       "summary": "Epoca 0 Epoca 50 Risultati prima e dopo la nostra preferenza umana RL post-allenamento. In entrambe le immagini non viene utilizzato alcun CFG. Abbiamo deciso di trovare un metodo post-addestramento RL semplice e radicato per i generatori di immagini di diffusione. Ne abbiamo realizzati alcuni...",
