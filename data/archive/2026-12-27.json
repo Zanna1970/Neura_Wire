@@ -1,8 +1,38 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T14:37:07.803926+01:00",
-  "count": 4,
+  "updated_at": "2026-12-27T19:12:10.893082+01:00",
+  "count": 6,
   "articles": [
+    {
+      "id": "feac6f0f4d6c1a52",
+      "title": "L’Asia-Pacifico chiude il 2026 in massima allerta informatica",
+      "title_en": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "L’Asia chiude il 2026 in grande allerta informatica poiché un sospetto attacco assistito dall’intelligenza artificiale colpisce il settore dei pagamenti cinese e una serie di violazioni dei dati mette a rischio le informazioni personali di milioni di persone in tutta la regione.",
+      "summary_en": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-27T18:00:00+01:00",
+      "date": "2026-12-27",
+      "translated": true
+    },
+    {
+      "id": "a696edd28276d6cb",
+      "title": "Protezioni dedicate alla crittoanalisi per Gemini",
+      "title_en": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "summary_en": "",
+      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind",
+      "category": "Laboratori",
+      "lang": "en",
+      "published_at": "2026-12-27T15:50:31+01:00",
+      "date": "2026-12-27",
+      "translated": true
+    },
     {
       "id": "ae276f75c04632b3",
       "title": "L'AI riproduce un vinile senza giradischi: basta la videocamera dello smartphone",
