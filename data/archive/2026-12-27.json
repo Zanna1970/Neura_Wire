@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T14:37:07.803926+01:00",
+  "count": 4,
+  "articles": [
+    {
+      "id": "ae276f75c04632b3",
+      "title": "L'AI riproduce un vinile senza giradischi: basta la videocamera dello smartphone",
+      "title_en": "L'AI riproduce un vinile senza giradischi: basta la videocamera dello smartphone",
+      "url": "https://www.hdblog.it/altadefinizione/articoli/n681347/openai-gpt-6-3-astra-dischi-vinile-videocamera/",
+      "summary": "GPT 6.3-Astra di OpenAI colpisce (e stupisce) ancora.",
+      "summary_en": "GPT 6.3-Astra di OpenAI colpisce (e stupisce) ancora.",
+      "image": "https://hd2.tudocdn.net/1054411?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-27T12:25:00+01:00",
+      "date": "2026-12-27",
+      "translated": true
+    },
+    {
+      "id": "a668106f0411dcb8",
+      "title": "Windows 11, Microsoft rilascia sfondi gratuiti ispirati al mitico \"Bliss\" di Windows XP",
+      "title_en": "Windows 11, Microsoft rilascia sfondi gratuiti ispirati al mitico \"Bliss\" di Windows XP",
+      "url": "https://www.hdblog.it/microsoft/articoli/n681336/windows-11-sfondo-bliss-xp-minimal-insider/",
+      "summary": "Un omaggio alla community degli Insider di cui tutti possono beneficiare. E senza AI!",
+      "summary_en": "Un omaggio alla community degli Insider di cui tutti possono beneficiare. E senza AI!",
+      "image": "https://hd2.tudocdn.net/1394012?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-27T10:25:00+01:00",
+      "date": "2026-12-27",
+      "translated": true
+    },
+    {
+      "id": "e0aaff8a0683afc1",
+      "title": "Intel Open Image Denoise 3.0 alpha, ricostruzione delle immagini con AI",
+      "title_en": "Intel Open Image Denoise 3.0 alpha, ricostruzione delle immagini con AI",
+      "url": "https://www.hdblog.it/intel/articoli/n681262/intel-open-image-denoise-3-0-alpha/",
+      "summary": "Intel rilascia la prima alpha di Open Image Denoise 3.0 con nuovi filtri neurali, denoising temporale e upscaling.",
+      "summary_en": "Intel rilascia la prima alpha di Open Image Denoise 3.0 con nuovi filtri neurali, denoising temporale e upscaling.",
+      "image": "https://hd2.tudocdn.net/1217440?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-27T09:55:00+01:00",
+      "date": "2026-12-27",
+      "translated": true
+    },
+    {
+      "id": "69de7cfd679c04b2",
+      "title": "OpenAI riprende i test di EIM-1, chiarito cosa è andato storto",
+      "title_en": "OpenAI riprende i test di EIM-1, chiarito cosa è andato storto",
+      "url": "https://www.hdblog.it/sicurezza/articoli/n681244/openai-eim1-ripresa-test-sicurezza/",
+      "summary": "OpenAI riprende i test interni di EIM-1 con condizioni più restrittive.",
+      "summary_en": "OpenAI riprende i test interni di EIM-1 con condizioni più restrittive.",
+      "image": "https://hd2.tudocdn.net/1372957?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-27T08:55:00+01:00",
+      "date": "2026-12-27",
+      "translated": true
+    }
+  ]
+}
