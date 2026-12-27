@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-27T19:12:10.893082+01:00",
-  "count": 19,
+  "updated_at": "2026-12-27T23:27:16.196759+01:00",
+  "count": 21,
   "articles": [
+    {
+      "id": "30bce7bad3c21c42",
+      "title": "Trump avverte i repubblicani che la legge sull’esportazione di chip renderebbe “inevitabile” l’attacco a Taiwan",
+      "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "Un messaggio inviato a nome del presidente Donald Trump avrebbe avvertito i repubblicani del Congresso che i nuovi controlli sulle esportazioni di chip “potrebbero finire, letteralmente, nella terza guerra mondiale”.",
+      "summary_en": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-27T23:15:00+01:00",
+      "date": "2026-12-27",
+      "translated": true
+    },
+    {
+      "id": "5677e413727ce4aa",
+      "title": "Google afferma che sta aggiungendo guardrail per impedire a Gemini di indebolire la crittografia",
+      "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "Può essere una decisione difficile per le aziende tecnologiche limitare le capacità dei modelli di intelligenza artificiale in nome della sicurezza.",
+      "summary_en": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2026-12-27T20:32:22+01:00",
+      "date": "2026-12-27",
+      "translated": true
+    },
     {
       "id": "feac6f0f4d6c1a52",
       "title": "L’Asia-Pacifico chiude il 2026 in massima allerta informatica",
