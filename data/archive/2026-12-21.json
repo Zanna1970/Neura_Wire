@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-28T17:56:59.977933+01:00",
+  "updated_at": "2026-12-28T23:53:19.278828+01:00",
   "count": 59,
   "articles": [
     {
@@ -53,7 +53,7 @@
       "title": "Rafforzare le reti neurali per lo spazio",
       "title_en": "Hardening Neural Networks for Space",
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "summary": "Con il recente entusiasmo per l’implementazione di nuove piattaforme informatiche nello spazio, è chiaro che i futuri modelli di deep learning verranno sempre più eseguiti in ambienti estremamente ostili, luoghi in cui l’hardware stesso è difficile da proteggere, come…",
+      "summary": "Con il recente entusiasmo per l'implementazione di nuove piattaforme informatiche nello spazio, è chiaro che i futuri modelli di deep learning verranno sempre più eseguiti in ambienti estremamente ostili, luoghi in cui l'hardware stesso è difficile da proteggere, come...",
       "summary_en": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like...",
       "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg",
       "source": "BAIR Berkeley",
@@ -878,7 +878,7 @@
       "title": "Hebbia ottiene la risposta giusta nel 40% di passaggi in meno con GPT-6.3",
       "title_en": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "Con GPT-6.3 Astra, Hebbia aiuta i team che si occupano di affari a dedicare meno tempo a mettere insieme i numeri e più tempo a valutare cosa significano.",
+      "summary": "Con GPT-6.3 Astra, Hebbia aiuta i team che si occupano di affari a dedicare meno tempo a mettere insieme i numeri e più tempo a valutare il loro significato.",
       "summary_en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "image": "",
       "source": "OpenAI News",

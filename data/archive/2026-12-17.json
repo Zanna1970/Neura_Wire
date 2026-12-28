@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-28T17:56:59.977933+01:00",
+  "updated_at": "2026-12-28T23:53:19.278828+01:00",
   "count": 74,
   "articles": [
     {
@@ -50,7 +50,7 @@
     },
     {
       "id": "b1fba7af952dba66",
-      "title": "Per adattare un modello di intelligenza artificiale a un dispositivo di piccole dimensioni, mantieni le note di formazione concise",
+      "title": "Per adattare un modello di intelligenza artificiale a un dispositivo di piccole dimensioni, mantieni le sue note di formazione concise",
       "title_en": "To adapt an AI model to a small device, keep its training notes concise",
       "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
       "summary": "I modelli di intelligenza artificiale tendono a scrivere tutti i calcoli durante l’addestramento, ma un nuovo metodo li aiuta a riassumere tali calcoli, risparmiando memoria su hardware con potenza di calcolo limitata.",
