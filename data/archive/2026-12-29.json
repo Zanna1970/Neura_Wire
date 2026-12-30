@@ -1,14 +1,14 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-30T00:46:29.640308+01:00",
+  "updated_at": "2026-12-30T15:31:46.989939+01:00",
   "count": 35,
   "articles": [
     {
       "id": "1e753c59111cefed",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "title": "Il capo dell’intelligenza artificiale di Meta ha definito gli esseri umani “stupidi” e ha predetto una società post-intelligenza artificiale in cui gli esseri umani non lavorano",
       "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York...",
+      "summary": "Alexandr Wang, 29enne capo dell'intelligenza artificiale di Meta, ha detto quest'anno a una stanza di fondatori di startup in un evento privato che l'intelligenza artificiale che la sua azienda e altri stanno sviluppando \"ovviamente\" supererà le loro capacità ad un certo punto, riferisce The New York...",
       "summary_en": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York...",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge AI",
@@ -16,7 +16,7 @@
       "lang": "en",
       "published_at": "2026-12-29T23:44:41+01:00",
       "date": "2026-12-29",
-      "translated": false
+      "translated": true
     },
     {
       "id": "61bf4d82f04fe398",
@@ -35,10 +35,10 @@
     },
     {
       "id": "aedbdae572fdea41",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "title": "Il CEO di XPeng afferma che i robot umanoidi potrebbero diventare più redditizi delle sue automobili",
       "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "summary": "Il fondatore e amministratore delegato di XPeng, He Xiaopeng, ha dichiarato a TechCrunch che si aspetta che il business della robotica umanoide dell'azienda generi più profitti rispetto al business automobilistico entro tre o quattro anni.",
       "summary_en": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "image": "",
       "source": "TechCrunch AI",
@@ -46,7 +46,7 @@
       "lang": "en",
       "published_at": "2026-12-29T21:15:00+01:00",
       "date": "2026-12-29",
-      "translated": false
+      "translated": true
     },
     {
       "id": "cd6ff5131c665a56",

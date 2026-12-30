@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-30T00:46:29.640308+01:00",
+  "updated_at": "2026-12-30T15:31:46.989939+01:00",
   "count": 59,
   "articles": [
     {
@@ -20,10 +20,10 @@
     },
     {
       "id": "3ecd191bae41a4bd",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "title": "I programmatori di vibrazioni affrontano il paywall \"Year in Sport\" di Strava da $ 80",
       "title_en": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
       "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "summary": "Developers are turning free data export into shareable cards.",
+      "summary": "Gli sviluppatori stanno trasformando l'esportazione gratuita dei dati in carte condivisibili.",
       "summary_en": "Developers are turning free data export into shareable cards.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
       "source": "Ars Technica AI",
@@ -31,7 +31,7 @@
       "lang": "en",
       "published_at": "2026-12-21T22:44:38+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "66b63f25964e89ff",
@@ -50,10 +50,10 @@
     },
     {
       "id": "b525f0f8cc38feb0",
-      "title": "Hardening Neural Networks for Space",
+      "title": "Rafforzare le reti neurali per lo spazio",
       "title_en": "Hardening Neural Networks for Space",
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like...",
+      "summary": "Con il recente entusiasmo per l'implementazione di nuove piattaforme informatiche nello spazio, è chiaro che i futuri modelli di deep learning verranno sempre più eseguiti in ambienti estremamente ostili, luoghi in cui l'hardware stesso è difficile da proteggere, come...",
       "summary_en": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like...",
       "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg",
       "source": "BAIR Berkeley",
@@ -61,14 +61,14 @@
       "lang": "en",
       "published_at": "2026-12-21T22:30:00+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "32295bde6758c431",
-      "title": "When AI can outthink us, what still makes humans special?",
+      "title": "Quando l’intelligenza artificiale può superarci, cosa rende ancora speciali gli esseri umani?",
       "title_en": "When AI can outthink us, what still makes humans special?",
       "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "summary": "Un filosofo cattolico offre un'alternativa alla visione morale della Silicon Valley.",
       "summary_en": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
       "source": "Ars Technica AI",
@@ -76,14 +76,14 @@
       "lang": "en",
       "published_at": "2026-12-21T22:08:03+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "3486b989550363b7",
-      "title": "Learning Continually from Inference Compute",
+      "title": "Apprendimento continuo dal calcolo dell'inferenza",
       "title_en": "Learning Continually from Inference Compute",
       "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-      "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common...",
+      "summary": "Figura 1. Popolazione al servizio. A sinistra: oggi, a ogni utente viene servito esattamente lo stesso modello e il calcolo impiegato per fornirlo non viene riutilizzato. A destra: proponiamo il servizio alla popolazione, dove (1) aggiungiamo una piccola quantità di rumore gaussiano a un comune...",
       "summary_en": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common...",
       "image": "https://bair.berkeley.edu/static/blog/population-serving/figures/population_serving_bots.svg",
       "source": "BAIR Berkeley",
@@ -91,14 +91,14 @@
       "lang": "en",
       "published_at": "2026-12-21T21:54:00+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "6bd8d134b36516b1",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "title": "I robot costruiscono parchi solari mentre la crescita dell’energia solare negli Stati Uniti si trova ad affrontare la carenza di manodopera",
       "title_en": "Robots build solar farms as US solar power growth faces labor shortage",
       "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "summary": "Un robot può installare 600 pannelli solari al giorno insieme a un collega umano.",
       "summary_en": "One robot can install 600 solar panels per day in tandem with a human coworker.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
       "source": "Ars Technica AI",
@@ -106,7 +106,7 @@
       "lang": "en",
       "published_at": "2026-12-21T21:29:59+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "8beb6d76e9cfa41a",
@@ -185,7 +185,7 @@
     },
     {
       "id": "67626c11204e8ab4",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "title": "LFM3 fino a 4,5 volte più veloce su laptop e telefoni con drafter DFlash2",
       "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "summary": "",
@@ -196,7 +196,7 @@
       "lang": "en",
       "published_at": "2026-12-21T19:12:39+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "81af4077ca019f91",
@@ -260,7 +260,7 @@
     },
     {
       "id": "52890464b930b8e6",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "title": "Dalla richiesta all'azione: controllo agente di Microduck in Isaac Sim e Jetson Orin Nano",
       "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "summary": "",
@@ -271,7 +271,7 @@
       "lang": "en",
       "published_at": "2026-12-21T18:08:49+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "8523379bf222734e",
@@ -380,10 +380,10 @@
     },
     {
       "id": "71e961dcc15b7cd5",
-      "title": "70 of our most helpful tips and prompts of 2026",
+      "title": "70 dei nostri suggerimenti e suggerimenti più utili del 2026",
       "title_en": "70 of our most helpful tips and prompts of 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "summary": "Banner riepilogativo animato del 2026 che scorre i titoli \"Suggerimenti per\" su nove argomenti oltre agli oggetti quotidiani 3D abbinati.",
       "summary_en": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
@@ -391,7 +391,7 @@
       "lang": "en",
       "published_at": "2026-12-21T17:00:00+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "5d70f75694213664",
@@ -515,10 +515,10 @@
     },
     {
       "id": "9935b53850acd722",
-      "title": "Introducing OpenAI Voyager",
+      "title": "Presentazione di OpenAI Voyager",
       "title_en": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "summary": "OpenAI Voyager è un nuovo programma che offre ad aziende e ricercatori l’accesso ai prossimi grandi passi avanti nelle capacità dell’intelligenza artificiale per risolvere problemi di lunga data e ottenere risultati precedentemente impossibili.",
       "summary_en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "image": "",
       "source": "OpenAI News",
@@ -526,7 +526,7 @@
       "lang": "en",
       "published_at": "2026-12-21T15:00:00+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "330def6cec5a330b",
@@ -800,10 +800,10 @@
     },
     {
       "id": "446ffdd3202a17c5",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "title": "GPT-Ada aiuta i fisici a fare progressi su problemi vecchi di decenni",
       "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
       "url": "https://openai.com/index/gpt-ada-physics",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summary": "In due preprint, i fisici descrivono come GPT-Ada li ha aiutati a modellare un universo in accelerazione e ad avvicinarsi alla simulazione del Modello Standard in tempo reale.",
       "summary_en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "image": "",
       "source": "OpenAI News",
@@ -811,14 +811,14 @@
       "lang": "en",
       "published_at": "2026-12-21T07:00:00+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "7686e777aa8296aa",
-      "title": "The next generation of game development",
+      "title": "La prossima generazione di sviluppo di giochi",
       "title_en": "The next generation of game development",
       "url": "https://openai.com/index/next-generation-game-development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "summary": "OpenAI ha utilizzato GPT-Ada per creare due giochi in due settimane. Abbiamo adattato CRITTERZ con i realizzatori e costruito Bite Size Town da zero.",
       "summary_en": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "image": "",
       "source": "OpenAI News",
@@ -826,7 +826,7 @@
       "lang": "en",
       "published_at": "2026-12-21T06:44:00+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "07e44abd1b4fe77c",
@@ -860,10 +860,10 @@
     },
     {
       "id": "7bcfd617ed679f32",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "title": "Presentazione di GPT‑6.2 Cyber e modelli cyber-critici in Daybreak",
       "title_en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summary": "Scopri GPT-6.2 Cyber, il nuovo modello di sicurezza informatica di OpenAI per la ricerca sulle vulnerabilità e il reverse engineering binario, con accesso anticipato tramite Daybreak Red.",
       "summary_en": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "image": "",
       "source": "OpenAI News",
@@ -871,14 +871,14 @@
       "lang": "en",
       "published_at": "2026-12-21T01:00:00+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     },
     {
       "id": "8d12fe1fc95325c9",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "title": "Hebbia ottiene la risposta giusta nel 40% di passaggi in meno con GPT-6.3",
       "title_en": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summary": "Con GPT-6.3 Astra, Hebbia aiuta i team che si occupano di affari a dedicare meno tempo a mettere insieme i numeri e più tempo a valutare cosa significano.",
       "summary_en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "image": "",
       "source": "OpenAI News",
@@ -886,7 +886,7 @@
       "lang": "en",
       "published_at": "2026-12-21T01:00:00+01:00",
       "date": "2026-12-21",
-      "translated": false
+      "translated": true
     }
   ]
 }

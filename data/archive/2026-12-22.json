@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-30T00:46:29.640308+01:00",
+  "updated_at": "2026-12-30T15:31:46.989939+01:00",
   "count": 53,
   "articles": [
     {
@@ -50,10 +50,10 @@
     },
     {
       "id": "bc00551f48e646dd",
-      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "title": "Membri della comunità del MIT eletti alla National Academy of Inventors per il 2026",
       "title_en": "MIT community members elected to the National Academy of Inventors for 2026",
       "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-      "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+      "summary": "I professori Juejun Hu e Dina Katabi, oltre ad altri 13 ex studenti del MIT, vengono premiati per le invenzioni di grande impatto.",
       "summary_en": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB",
       "source": "MIT News AI",
@@ -61,7 +61,7 @@
       "lang": "en",
       "published_at": "2026-12-22T21:15:00+01:00",
       "date": "2026-12-22",
-      "translated": false
+      "translated": true
     },
     {
       "id": "649f4c9ce0404bf6",
@@ -80,10 +80,10 @@
     },
     {
       "id": "485b3725f878d0a2",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title": "Il nuovo ChatGPT per i servizi finanziari diventa più intelligente con GPT-6.3 Astra",
       "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "summary": "Esplora il nuovo ChatGPT per i servizi finanziari con GPT-6.3 Astra: ragionamento finanziario più forte, ricerca finanziaria migliorata, strumenti di screening aziendale e dati finanziari ampliati.",
       "summary_en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "image": "",
       "source": "OpenAI News",
@@ -91,7 +91,7 @@
       "lang": "en",
       "published_at": "2026-12-22T20:00:00+01:00",
       "date": "2026-12-22",
-      "translated": false
+      "translated": true
     },
     {
       "id": "3fdf528f6bad66b4",
@@ -125,10 +125,10 @@
     },
     {
       "id": "71c683c4ef2f7c32",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "title": "Il Congresso ha semplicemente reso molto più difficile per Trump mantenere la tregua commerciale con la Cina",
       "title_en": "Congress just made it a lot harder for Trump to keep his trade truce with China",
       "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "summary": "Il Congresso lo definisce “il più forte pacchetto di controlli sulle esportazioni di tutti i tempi”. La Cina la chiama “coercizione”.",
       "summary_en": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
       "source": "Ars Technica AI",
@@ -136,7 +136,7 @@
       "lang": "en",
       "published_at": "2026-12-22T18:20:26+01:00",
       "date": "2026-12-22",
-      "translated": false
+      "translated": true
     },
     {
       "id": "3251e425815587bf",
@@ -350,10 +350,10 @@
     },
     {
       "id": "3df0162a4f68cdb9",
-      "title": "Bringing real-time security oversight to AI agents",
+      "title": "Fornire supervisione della sicurezza in tempo reale agli agenti AI",
       "title_en": "Bringing real-time security oversight to AI agents",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "summary": "Una prima valutazione dell'agente di supervisione della sicurezza integrato di Google DeepMind.",
       "summary_en": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind",
@@ -361,7 +361,7 @@
       "lang": "en",
       "published_at": "2026-12-22T15:02:46+01:00",
       "date": "2026-12-22",
-      "translated": false
+      "translated": true
     },
     {
       "id": "fd11a2c641581e40",
@@ -455,10 +455,10 @@
     },
     {
       "id": "bcb138e2775990be",
-      "title": "An update on OpenAI’s approach to safety cases",
+      "title": "Un aggiornamento sull’approccio di OpenAI ai casi di sicurezza",
       "title_en": "An update on OpenAI’s approach to safety cases",
       "url": "https://openai.com/index/openai-safety-cases-update",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "summary": "OpenAI utilizza casi di sicurezza per decidere quando avviare o mettere in pausa una corsa di allenamento. Spieghiamo come i team valutano l'allineamento, il contenimento e il monitoraggio.",
       "summary_en": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "image": "",
       "source": "OpenAI News",
@@ -466,7 +466,7 @@
       "lang": "en",
       "published_at": "2026-12-22T13:00:00+01:00",
       "date": "2026-12-22",
-      "translated": false
+      "translated": true
     },
     {
       "id": "c5f9f983fef237b0",
@@ -665,10 +665,10 @@
     },
     {
       "id": "253530a76ce893de",
-      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "title": "Gli ingegneri del MIT utilizzano l’intelligenza artificiale per ridurre l’usura nella produzione di idrogeno verde",
       "title_en": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
       "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+      "summary": "Un nuovo sistema affronta le condizioni fluttuanti per determinare come gli elettrolizzatori a idrogeno dovrebbero aumentare o diminuire, riducendo al minimo il degrado dei materiali.",
       "summary_en": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe",
       "source": "MIT News AI",
@@ -676,7 +676,7 @@
       "lang": "en",
       "published_at": "2026-12-22T11:00:00+01:00",
       "date": "2026-12-22",
-      "translated": false
+      "translated": true
     },
     {
       "id": "45d61aacc61105a0",
@@ -770,10 +770,10 @@
     },
     {
       "id": "f0d10c2831494cc6",
-      "title": "Opening an OpenAI Office in Canada",
+      "title": "Apertura di un ufficio OpenAI in Canada",
       "title_en": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "summary": "OpenAI sta aprendo un ufficio a Toronto e assumendo a livello locale. Scopri come le aziende canadesi utilizzano l'intelligenza artificiale per gestire l'inventario e rivedere i documenti finanziari.",
       "summary_en": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "image": "",
       "source": "OpenAI News",
@@ -781,7 +781,7 @@
       "lang": "en",
       "published_at": "2026-12-22T01:00:00+01:00",
       "date": "2026-12-22",
-      "translated": false
+      "translated": true
     },
     {
       "id": "aa140ca0ac26bc4a",
