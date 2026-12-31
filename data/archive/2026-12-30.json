@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-31T15:43:57.983897+01:00",
-  "count": 32,
+  "updated_at": "2026-12-31T21:06:11.953807+01:00",
+  "count": 33,
   "articles": [
     {
       "id": "00d13c5e18cf674a",
@@ -465,6 +465,21 @@
       "category": "Media & Tech",
       "lang": "en",
       "published_at": "2026-12-30T01:02:26+01:00",
+      "date": "2026-12-30",
+      "translated": true
+    },
+    {
+      "id": "bd9980bea6647d2d",
+      "title": "Agentic Resource Discovery 1.0 e Banyan: connessione degli agenti agli Open Data mondiali",
+      "title_en": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "summary_en": "",
+      "image": "",
+      "source": "Hugging Face",
+      "category": "Laboratori",
+      "lang": "en",
+      "published_at": "2026-12-30T01:00:00+01:00",
       "date": "2026-12-30",
       "translated": true
     },
