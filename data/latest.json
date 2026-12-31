@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-31T21:06:11.953807+01:00",
-  "count": 82,
+  "updated_at": "2027-01-01T00:43:08.344672+01:00",
+  "count": 83,
   "articles": [
+    {
+      "id": "465c975c68903f2c",
+      "title": "Le accuse di Mattarella ai signori dell’AI, tema chiave 2027",
+      "title_en": "Le accuse di Mattarella ai signori dell’AI, tema chiave 2027",
+      "url": "https://www.agendadigitale.eu/cultura-digitale/le-accuse-di-mattarella-ai-signori-dellai-tema-chiave-2027/",
+      "summary": "Nel discorso di Mattarella sull'intelligenza artificiale, sotto accusa i produttori, che hanno anteposto primato e profitto alla responsabilità. Vedremo nel 2027 quanto spazio sapremo preservare per i valori e le prerogative umane...",
+      "summary_en": "Nel discorso di Mattarella sull'intelligenza artificiale, sotto accusa i produttori, che hanno anteposto primato e profitto alla responsabilità. Vedremo nel 2027 quanto spazio sapremo preservare per i valori e le prerogative umane...",
+      "image": "",
+      "source": "Agenda Digitale",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2026-12-31T21:29:24+01:00",
+      "date": "2026-12-31",
+      "translated": true
+    },
     {
       "id": "3e567ddae446f2b8",
       "title": "L’intelligenza artificiale sta escogitando calcoli che persino gli esperti trovano strani",
