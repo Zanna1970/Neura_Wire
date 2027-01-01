@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2027-01-01T16:09:01.563725+01:00",
+  "updated_at": "2027-01-01T21:19:37.922868+01:00",
   "count": 59,
   "articles": [
     {
@@ -878,7 +878,7 @@
       "title": "Hebbia ottiene la risposta giusta nel 40% di passaggi in meno con GPT-6.3",
       "title_en": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "Con GPT-6.3 Astra, Hebbia aiuta i team che si occupano di affari a dedicare meno tempo a mettere insieme i numeri e più tempo a valutare il loro significato.",
+      "summary": "Con GPT-6.3 Astra, Hebbia aiuta i team che si occupano di affari a dedicare meno tempo a mettere insieme i numeri e più tempo a valutare cosa significano.",
       "summary_en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "image": "",
       "source": "OpenAI News",
