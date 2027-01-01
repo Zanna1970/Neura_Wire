@@ -1,8 +1,23 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T21:19:37.922868+01:00",
-  "count": 12,
+  "updated_at": "2027-01-02T00:50:30.197155+01:00",
+  "count": 13,
   "articles": [
+    {
+      "id": "866a936d2cbc0478",
+      "title": "Plaud afferma che un hacker potrebbe aver avuto accesso alle tue registrazioni e conversazioni private",
+      "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Qualcuno ti ha mai registrato con un registratore vocale Plaud AI? È possibile che un hacker abbia ora una registrazione completa, una trascrizione e/o un riepilogo AI delle cose che hai detto. Plaud ha appena annunciato una violazione dei dati, in cui un hacker...",
+      "summary_en": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker...",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2027-01-01T22:08:31+01:00",
+      "date": "2027-01-01",
+      "translated": true
+    },
     {
       "id": "e6b9c48d9144cf04",
       "title": "Come riprendere il controllo del tuo feed se rimani fedele ai social media",
