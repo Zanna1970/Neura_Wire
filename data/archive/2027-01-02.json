@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T14:54:13.281612+01:00",
+  "count": 4,
+  "articles": [
+    {
+      "id": "6f993acd8f9adf53",
+      "title": "Un'intelligenza aliena ci supererà nel 2027: le 15 previsioni del CEO di Microsoft AI",
+      "title_en": "Un'intelligenza aliena ci supererà nel 2027: le 15 previsioni del CEO di Microsoft AI",
+      "url": "https://www.hdblog.it/sicurezza/articoli/n681757/ai-2027-previsioni-ceo-microsoftai/",
+      "summary": "Priorità: la sicurezza.",
+      "summary_en": "Priorità: la sicurezza.",
+      "image": "https://hd2.tudocdn.net/1394774?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2027-01-02T11:55:00+01:00",
+      "date": "2027-01-02",
+      "translated": true
+    },
+    {
+      "id": "5f6e2bda90eade5e",
+      "title": "Plaud, violazione dei dati: registrazioni e trascrizioni AI a rischio",
+      "title_en": "Plaud, violazione dei dati: registrazioni e trascrizioni AI a rischio",
+      "url": "https://www.hdblog.it/sicurezza/articoli/n681803/plaud-attacco-cloud-registrazioni-trascrizioni/",
+      "summary": "Plaud conferma un accesso non autorizzato al cloud: coinvolti audio, trascrizioni e riepiloghi AI di alcuni clienti.",
+      "summary_en": "Plaud conferma un accesso non autorizzato al cloud: coinvolti audio, trascrizioni e riepiloghi AI di alcuni clienti.",
+      "image": "https://hd2.tudocdn.net/1281774?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2027-01-02T10:55:00+01:00",
+      "date": "2027-01-02",
+      "translated": true
+    },
+    {
+      "id": "c5d18801568d00fe",
+      "title": "ChatGPT, Gemini e Claude peggiorano? Cosa dicono i test degli utenti",
+      "title_en": "ChatGPT, Gemini e Claude peggiorano? Cosa dicono i test degli utenti",
+      "url": "https://www.hdblog.it/applicazioni/articoli/n681804/chatgpt-gemini-claude-qualita-modelli-ai-test/",
+      "summary": "Le segnalazioni di regressioni di GPT-6.3 Astra, Gemini Neon e Claude sollevano dubbi sulla qualità dei modelli AI.",
+      "summary_en": "Le segnalazioni di regressioni di GPT-6.3 Astra, Gemini Neon e Claude sollevano dubbi sulla qualità dei modelli AI.",
+      "image": "https://hd2.tudocdn.net/1324095?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2027-01-02T10:25:00+01:00",
+      "date": "2027-01-02",
+      "translated": true
+    },
+    {
+      "id": "1ea719ea60737e4c",
+      "title": "Codex inviava codice ai server con la telemetria disattivata: il bug",
+      "title_en": "Codex inviava codice ai server con la telemetria disattivata: il bug",
+      "url": "https://www.hdblog.it/linux/articoli/n681802/codex-bug-telemetria-invio-codice-openai/",
+      "summary": "OpenAI conferma un bug di Codex: le modifiche locali al codice erano inviate ai server anche con analytics disattivate.",
+      "summary_en": "OpenAI conferma un bug di Codex: le modifiche locali al codice erano inviate ai server anche con analytics disattivate.",
+      "image": "https://hd2.tudocdn.net/1365019?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2027-01-02T07:55:00+01:00",
+      "date": "2027-01-02",
+      "translated": true
+    }
+  ]
+}
