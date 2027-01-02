@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-02T14:54:13.281612+01:00",
-  "count": 33,
+  "updated_at": "2027-01-02T19:39:57.459590+01:00",
+  "count": 35,
   "articles": [
+    {
+      "id": "4b74ee7f346335ee",
+      "title": "Una brutta settimana per l’antropologia e la privacy",
+      "title_en": "A bad week for Anthropic and privacy",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "summary": "Ops.",
+      "summary_en": "Oops.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Media & Tech",
+      "lang": "en",
+      "published_at": "2027-01-02T19:12:30+01:00",
+      "date": "2027-01-02",
+      "translated": true
+    },
+    {
+      "id": "91a655befb28208e",
+      "title": "Compra una Porsche per 11.000 dollari e le rifà l'infotainment con l'aiuto dell'IA",
+      "title_en": "Compra una Porsche per 11.000 dollari e le rifà l'infotainment con l'aiuto dell'IA",
+      "url": "https://www.hdmotori.it/porsche-boxster-infotainment-ia/",
+      "summary": "Il proprietario di una Porsche Boxster RS 60 Spyder ha utilizzato Gemini per realizzare un sistema multimediale ispirato all'anime Neon Genesis Evangelion",
+      "summary_en": "Il proprietario di una Porsche Boxster RS 60 Spyder ha utilizzato Gemini per realizzare un sistema multimediale ispirato all'anime Neon Genesis Evangelion",
+      "image": "https://hd2.tudocdn.net/1394816?w=660",
+      "source": "HDblog",
+      "category": "Italia",
+      "lang": "it",
+      "published_at": "2027-01-02T14:00:23+01:00",
+      "date": "2027-01-02",
+      "translated": true
+    },
     {
       "id": "6f993acd8f9adf53",
       "title": "Un'intelligenza aliena ci supererà nel 2027: le 15 previsioni del CEO di Microsoft AI",
